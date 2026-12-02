@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CESCT — Classical Telugu Resource Derivation Workbench</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-emblem">తె</div>
+        <div>
+          <h1>Classical Telugu Resource Derivation Workbench</h1>
+          <p class="subtitle">Centre of Excellence for Studies in Classical Telugu (CESCT) · 10-Stage Philological &amp; Computational Toolkit</p>
+        </div>
+      </div>
+      <div class="header-actions" id="exportBar" style="display:none;">
+        <span class="export-label">Export:</span>
+        <button class="btn btn-sm btn-outline" onclick="downloadExport('tei-xml')">TEI-XML</button>
+        <button class="btn btn-sm btn-outline" onclick="downloadExport('conllu')">CoNLL-U</button>
+        <button class="btn btn-sm btn-outline" onclick="downloadExport('csv-zip')">CSV Bundle</button>
+        <button class="btn btn-sm btn-outline" onclick="downloadExport('sqlite')">SQLite DB</button>
+        <button class="btn btn-sm btn-outline" onclick="downloadExport('json')">JSON</button>
+        <button class="btn btn-sm btn-outline" onclick="downloadExport('inverted-index')">Inverted Index</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Input Workbench Panel -->
+    <section class="card input-panel" id="inputSection">
+      <div class="panel-header">
+        <div>
+          <h2>Input Plain Text / Raw OCR Output</h2>
+          <p class="muted">Paste raw Classical Telugu OCR text or upload a UTF-8 <code>.txt</code> file. Supports canto headings (ఆశ్వాసము/పర్వము/కాండము) and verse meter markers (ఉ., చ., శా., మ., కం., ఆ.వె., తే.గీ., సీ., ద్వి., వ.).</p>
+        </div>
+        <div class="sample-buttons">
+          <button class="btn btn-secondary btn-sm" onclick="loadSample('classical_anthology')">Load Sample Anthology (9 Meters)</button>
+          <button class="btn btn-secondary btn-sm" onclick="toggleComparisonPanel()">+ Compare Second Text (Stylometry)</button>
+        </div>
+      </div>
+
+      <div class="input-grid">
+        <div class="input-col">
+          <div class="field-row">
+            <label for="docTitle">Primary Text Title</label>
+            <input type="text" id="docTitle" value="Classical Telugu Anthology" placeholder="e.g., Āndhra Mahābhāratam — Ādi Parvamu" />
+            <label class="file-upload-btn">
+              Upload .txt
+              <input type="file" id="primaryFile" accept=".txt,.text" onchange="readFileIntoTextarea(this, 'primaryText', 'docTitle')" />
+            </label>
+          </div>
+          <textarea id="primaryText" class="telugu-input" rows="8" placeholder="ఇక్కడ ప్రాచీన తెలుగు పాఠ్యమును లేదా OCR ఔట్‌పుట్‌ను అతికించండి... (Paste Classical Telugu raw OCR text here)"></textarea>
+        </div>
+
+        <div class="input-col" id="comparisonPanel" style="display:none;">
+          <div class="field-row">
+            <label for="compTitle">Comparison Text Title</label>
+            <input type="text" id="compTitle" value="Sumatī–Vemana Śatakam" placeholder="Second text for Burrows' Delta & Keyness" />
+            <button class="btn btn-secondary btn-sm" onclick="loadSample('comparison_satakam', true)">Load Śatakam Sample</button>
+            <label class="file-upload-btn">
+              Upload .txt
+              <input type="file" id="compFile" accept=".txt,.text" onchange="readFileIntoTextarea(this, 'compText', 'compTitle')" />
+            </label>
+          </div>
+          <textarea id="compText" class="telugu-input" rows="8" placeholder="తులనాత్మక శైలీశాస్త్ర విశ్లేషణ కొరకు రెండవ తెలుగు పాఠ్యమును ఇవ్వండి (Optional second text for Stylometry, Keyness & Intertextual Links)..."></textarea>
+        </div>
+      </div>
+
+      <div class="run-bar">
+        <div class="run-options">
+          <label>KWIC Window:
+            <input type="number" id="kwicWindow" value="4" min="1" max="10" style="width:60px;" /> words
+          </label>
+        </div>
+        <div class="run-cta">
+          <span id="statusText" class="status-msg"></span>
+          <button class="btn btn-primary btn-lg" id="runBtn" onclick="runDerivation()">
+            Derive All 10 Classical Telugu Resources
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Dashboard -->
+    <section id="resultsArea" style="display:none;">
+      <!-- Top Summary KPI Strip -->
+      <div class="kpi-strip" id="topKpiStrip"></div>
+
+      <!-- 10-Module Navigation Tabs -->
+      <nav class="tabs-nav" id="tabsNav">
+        <button class="tab-btn active" data-tab="tab-1">1. Preprocessing</button>
+        <button class="tab-btn" data-tab="tab-2">2. Statistics</button>
+        <button class="tab-btn" data-tab="tab-3">3. Lexical</button>
+        <button class="tab-btn" data-tab="tab-4">4. Collocations</button>
+        <button class="tab-btn" data-tab="tab-5">5. Morphology</button>
+        <button class="tab-btn" data-tab="tab-6">6. Etymology</button>
+        <button class="tab-btn" data-tab="tab-7">7. Prosody</button>
+        <button class="tab-btn" data-tab="tab-8">8. Stylometry</button>
+        <button class="tab-btn" data-tab="tab-9">9. Semantics</button>
+        <button class="tab-btn" data-tab="tab-10">10. Reference &amp; Search</button>
+      </nav>
+
+      <!-- Tab Panels -->
+      <div id="tab-1" class="tab-panel active"></div>
+      <div id="tab-2" class="tab-panel"></div>
+      <div id="tab-3" class="tab-panel"></div>
+      <div id="tab-4" class="tab-panel"></div>
+      <div id="tab-5" class="tab-panel"></div>
+      <div id="tab-6" class="tab-panel"></div>
+      <div id="tab-7" class="tab-panel"></div>
+      <div id="tab-8" class="tab-panel"></div>
+      <div id="tab-9" class="tab-panel"></div>
+      <div id="tab-10" class="tab-panel"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    Centre of Excellence for Studies in Classical Telugu (CESCT) · Classical Telugu Resource Derivation Toolkit
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

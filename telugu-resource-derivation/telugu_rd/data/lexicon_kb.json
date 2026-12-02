@@ -1,0 +1,8265 @@
+{
+  "source": "Mined from 554 authentic Classical Telugu verses & 381 meter specs in Chandamu",
+  "stats": {
+    "total_verses_mined": 564,
+    "unique_telugu_types": 6587,
+    "orthographic_variants": 600,
+    "tatsama_stems": 900,
+    "desya_words": 600,
+    "archaic_words": 500,
+    "sandhi_stems": 858,
+    "prosody_terms": 545
+  },
+  "orthographic_variants": [
+    {
+      "archaic": "మఱి",
+      "modern": "మరి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 8
+    },
+    {
+      "archaic": "కృష్ణయ్యా",
+      "modern": "కృష్ణయ్యా",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 8
+    },
+    {
+      "archaic": "బగున్",
+      "modern": "బగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 8
+    },
+    {
+      "archaic": "గలఁ",
+      "modern": "గల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 7
+    },
+    {
+      "archaic": "దగున్",
+      "modern": "దగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 6
+    },
+    {
+      "archaic": "మూఁడు",
+      "modern": "మూడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 5
+    },
+    {
+      "archaic": "విన్",
+      "modern": "విను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 5
+    },
+    {
+      "archaic": "హరిఁ",
+      "modern": "హరి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "మీఁది",
+      "modern": "మీది",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "యయ్యెన్",
+      "modern": "యయ్యెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "ఉపస్థితముచేయున్",
+      "modern": "ఉపస్థితముచేయును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "జస్తగాప్తిన్",
+      "modern": "జస్తగాప్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "యొప్పున్",
+      "modern": "యొప్పును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "జెప్పన్",
+      "modern": "జెప్పను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "యగున్",
+      "modern": "యగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "లమరున్",
+      "modern": "లమరును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "మహితోజ్జ్వలన్",
+      "modern": "మహితోజ్జ్వలను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "నాదగున్",
+      "modern": "నాదగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "లలితన్",
+      "modern": "లలితను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "నవమాలినిన్",
+      "modern": "నవమాలినిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "నొప్పున్",
+      "modern": "నొప్పును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "మొప్పన్",
+      "modern": "మొప్పను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "కరులన్",
+      "modern": "కరులను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "సజసాగాలన్",
+      "modern": "సజసాగాలను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "వృత్తము",
+      "modern": "వృత్తము",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "రంగనృపతీ",
+      "modern": "రంగనృపతీ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "నశ్వగతిన్",
+      "modern": "నశ్వగతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "వంశపత్రపతితన్",
+      "modern": "వంశపత్రపతితను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "గజంబులఁ",
+      "modern": "గజంబుల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "జంపకకేసరిన్",
+      "modern": "జంపకకేసరిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "లగమున్",
+      "modern": "లగమును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "యయల్గంబులోలాఖ్యన్",
+      "modern": "యయల్గంబులోలాఖ్యను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "లపవాహాఖ్యన్",
+      "modern": "లపవాహాఖ్యను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "మత్తాక్రీడన్",
+      "modern": "మత్తాక్రీడను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "యతులమరన్",
+      "modern": "యతులమరను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 4
+    },
+    {
+      "archaic": "కృష్ణ",
+      "modern": "కృష్ణ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "మఱియు",
+      "modern": "మరియు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "శివరామకృష్ణ",
+      "modern": "శివరామకృష్ణ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "లోకరక్షణకృత్యులోకైకనిత్యు",
+      "modern": "లోకరక్షణకృత్యులోకైకనిత్యు",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "డంచుఁ",
+      "modern": "డంచు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "జరగుఁ",
+      "modern": "జరగు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "మమ్ము",
+      "modern": "మము",
+      "categories": [
+        "classical -మ్ము → -ము"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "కరుణఁ",
+      "modern": "కరుణ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "ధృతి",
+      "modern": "ధృతి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "రేఫయున్",
+      "modern": "రేఫయును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "లొందన్",
+      "modern": "లొందను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "ఇతఁడు",
+      "modern": "ఇతడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "షడ్యతిన్",
+      "modern": "షడ్యతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "చనున్",
+      "modern": "చనును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "మదిన్",
+      "modern": "మదిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "యంచున్",
+      "modern": "యంచును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "డంచున్",
+      "modern": "డంచును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "గనఁగన్",
+      "modern": "గనగను",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "మమ్ముఁ",
+      "modern": "మమ్ము",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "మీఁదన్",
+      "modern": "మీదను",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "వసుమతిన్",
+      "modern": "వసుమతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "నిజంబు",
+      "modern": "నిజము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "గలయఁగ",
+      "modern": "గలయగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "నసయుతములగుచున్",
+      "modern": "నసయుతములగుచును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "డెవ్వఁడు",
+      "modern": "డెవ్వడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "మమరున్",
+      "modern": "మమరును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "గృతులన్",
+      "modern": "గృతులను",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "నియుక్తిన్",
+      "modern": "నియుక్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 3
+    },
+    {
+      "archaic": "లుఠదభంగతరంగమృదంగనిశ్వన",
+      "modern": "లుఠదభంగతరంగమృదంగనిశ్వన",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కలాపకలాపిజాలమున్",
+      "modern": "కలాపకలాపిజాలమును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ఘటకచరత్కరేణుకరకంపితసారముశీతసైలమున్",
+      "modern": "ఘటకచరత్కరేణుకరకంపితసారముశీతసైలమును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ననఁగ",
+      "modern": "ననగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జెప్పఁ",
+      "modern": "జెప్ప",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కృతుల",
+      "modern": "కృతుల",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ద్విపదకుఁ",
+      "modern": "ద్విపదకు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గీర్తించుచోఁ",
+      "modern": "గీర్తించుచో",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "యతిమాఱు",
+      "modern": "యతిమారు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నేఁ",
+      "modern": "నే",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కలఁ",
+      "modern": "కల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వాఁడు",
+      "modern": "వాడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "డనఁగఁ",
+      "modern": "డనగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గృతి",
+      "modern": "గృతి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సురరక్షకునిఁ",
+      "modern": "సురరక్షకుని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మధువైరిఁ",
+      "modern": "మధువైరి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ఫాలాక్షుఁ",
+      "modern": "ఫాలాక్షు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కిచ్చెఁ",
+      "modern": "కిచ్చె",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బెంపుఁ",
+      "modern": "బెంపు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గంటిఁ",
+      "modern": "గంటి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కవచాదిదైత్యులఁ",
+      "modern": "కవచాదిదైత్యుల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నాఁడు",
+      "modern": "నాడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కురుకులాంభోనిధిఁ",
+      "modern": "కురుకులాంభోనిధి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సిద్ధంబు",
+      "modern": "సిద్ధము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మాకర్ణనీయంబు",
+      "modern": "మాకర్ణనీయము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గృహములలోపల",
+      "modern": "గృహములలోపల",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గృహమేధులగు",
+      "modern": "గృహమేధులగు",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నెఱుఁగ",
+      "modern": "నెరుగ",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నిద్రాసక్తిఁ",
+      "modern": "నిద్రాసక్తి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పోవుఁ",
+      "modern": "పోవు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మూలాధారచక్రంబుఁ",
+      "modern": "మూలాధారచక్రంబు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ప్రాణంబు",
+      "modern": "ప్రాణము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బిగియఁ",
+      "modern": "బిగియ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నాభితలముఁ",
+      "modern": "నాభితలము",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "హృత్సరోజము",
+      "modern": "హృత్సరోజము",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కెగయఁ",
+      "modern": "కెగయ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "యటమీఁద",
+      "modern": "యటమీద",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "క్రమ్మఱఁ",
+      "modern": "క్రమ్మర",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మూలమునకుఁ",
+      "modern": "మూలమునకు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దఱిమి",
+      "modern": "దరిమి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భ్రూయుగమధ్యంబు",
+      "modern": "భ్రూయుగమధ్యము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దృ",
+      "modern": "దృ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మృగమద",
+      "modern": "మృగమద",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నిజహృదయ",
+      "modern": "నిజహృదయ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మృగమదము",
+      "modern": "మృగమదము",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నలఁతిపవడముఁ",
+      "modern": "నలతిపవడము",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నెసఁగిన",
+      "modern": "నెసగిన",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నెఱయు",
+      "modern": "నెరయు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "హృదయ",
+      "modern": "హృదయ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గురుఁడు",
+      "modern": "గురుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "హంసపంచకంబు",
+      "modern": "హంసపంచకము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జతజంబు",
+      "modern": "జతజము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నొందున్",
+      "modern": "నొందును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మూఁటన్",
+      "modern": "మూటను",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వృత్తం",
+      "modern": "వృత్తం",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వృత్త",
+      "modern": "వృత్త",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గృష్ణా",
+      "modern": "గృష్ణా",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మగుచున్",
+      "modern": "మగుచును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దగన్",
+      "modern": "దగను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నిత్యాసదృక్షుండు",
+      "modern": "నిత్యాసదృక్షుండు",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సౌఖ్యమ్ము",
+      "modern": "సౌఖ్యము",
+      "categories": [
+        "classical -మ్ము → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నొండెన్",
+      "modern": "నొండెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "చెందన్",
+      "modern": "చెందను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గకారావసానంబు",
+      "modern": "గకారావసానము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మేపారఁ",
+      "modern": "మేపార",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రెల్లప్పుడున్",
+      "modern": "రెల్లప్పుడును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వృత్తమమరున్",
+      "modern": "వృత్తమమరును",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సంభవయతిన్",
+      "modern": "సంభవయతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "యొప్పగున్",
+      "modern": "యొప్పగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "విశ్రాంతిన్",
+      "modern": "విశ్రాంతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గురుయుక్తిన్",
+      "modern": "గురుయుక్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భామగురుప్రతిభన్",
+      "modern": "భామగురుప్రతిభను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బెంపొందన్",
+      "modern": "బెంపొందను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గోమలవృత్తమగున్",
+      "modern": "గోమలవృత్తమగును",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గ్రుఁడు",
+      "modern": "గ్రుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మొప్పున్",
+      "modern": "మొప్పును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భజింతున్",
+      "modern": "భజింతును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "అంతన్",
+      "modern": "అంతను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పొందఁ",
+      "modern": "పొంద",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సాగన్",
+      "modern": "సాగను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సరోజనాభున్",
+      "modern": "సరోజనాభును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జతజద్విగోక్తిన్",
+      "modern": "జతజద్విగోక్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బారన్",
+      "modern": "బారను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ధరన్",
+      "modern": "ధరను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జరించున్",
+      "modern": "జరించును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వెలయఁగఁ",
+      "modern": "వెలయగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ధరిత్రిన్",
+      "modern": "ధరిత్రిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జేసెన్",
+      "modern": "జేసెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సమాఖ్యన్",
+      "modern": "సమాఖ్యను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నొప్పగున్",
+      "modern": "నొప్పగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బంభరగానమగున్",
+      "modern": "బంభరగానమగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రంగనృపా",
+      "modern": "రంగనృపా",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "లతావృత్తము",
+      "modern": "లతావృత్తము",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "చెలువమరున్",
+      "modern": "చెలువమరును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భక్తిన్",
+      "modern": "భక్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పొందఁగాఁ",
+      "modern": "పొందగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భూనుతమయ్యెన్",
+      "modern": "భూనుతమయ్యెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నాడుచున్",
+      "modern": "నాడుచును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "విశ్రమమునన్",
+      "modern": "విశ్రమమునను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నుతింపఁగా",
+      "modern": "నుతింపగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వసనంబులూడఁగఁ",
+      "modern": "వసనంబులూడగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బడఁతి",
+      "modern": "బడతి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పఱవన్",
+      "modern": "పరవను",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నఱ",
+      "modern": "నర",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "తగులఁబడియున్",
+      "modern": "తగులబడియును",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "చూపులఁ",
+      "modern": "చూపుల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దిగ్యతిఁ",
+      "modern": "దిగ్యతి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జరేఫలున్",
+      "modern": "జరేఫలును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నలినిఁ",
+      "modern": "నలిని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నానజసలున్",
+      "modern": "నానజసలును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "లష్టవిశ్రమరీతిఁ",
+      "modern": "లష్టవిశ్రమరీతి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దనరినన్",
+      "modern": "దనరినను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రంగనృపాల",
+      "modern": "రంగనృపాల",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గయుక్తిఁ",
+      "modern": "గయుక్తి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "యరయఁ",
+      "modern": "యరయ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జంద్రభానువృత్తమౌను",
+      "modern": "జంద్రభానువృత్తమౌను",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గడున్",
+      "modern": "గడును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సరసిరుహభవసదృశచతుర",
+      "modern": "సరసిరుహభవసదృశచతుర",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గాగన్",
+      "modern": "గాగను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "శ్రీనాథున్",
+      "modern": "శ్రీనాథును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దేవరాజమునకుఁ",
+      "modern": "దేవరాజమునకు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రసాంద్రగణములన్",
+      "modern": "రసాంద్రగణములను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "చెన్నగున్",
+      "modern": "చెన్నగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సూర్యయతిన్",
+      "modern": "సూర్యయతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "యెల్లకృతుల",
+      "modern": "యెల్లకృతుల",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కల్పితభాగలన్",
+      "modern": "కల్పితభాగలను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దిశాయతిన్",
+      "modern": "దిశాయతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వాఁడె",
+      "modern": "వాడె",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ద్రిదివద్రుమంబు",
+      "modern": "ద్రిదివద్రుమము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ధరిత్రికిన్",
+      "modern": "ధరిత్రికిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బోఁడిమి",
+      "modern": "బోడిమి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "శూరుఁ",
+      "modern": "శూరు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "డీతనిఁ",
+      "modern": "డీతని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నెవ్వరున్",
+      "modern": "నెవ్వరును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వీఁ",
+      "modern": "వీ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భీమవిశ్రమవృత్తి",
+      "modern": "భీమవిశ్రమవృత్తి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వేఁడి",
+      "modern": "వేడి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "లొందఁగాన్",
+      "modern": "లొందగాను",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పట్టున్",
+      "modern": "పట్టును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పోరుచున్",
+      "modern": "పోరుచును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నిహద్దపదమున్",
+      "modern": "నిహద్దపదమును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దీనదశన్",
+      "modern": "దీనదశను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "శల్యమైన్",
+      "modern": "శల్యమైను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పారున్",
+      "modern": "పారును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నజాభరసంబులున్",
+      "modern": "నజాభరసంబులును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "గృతిన్",
+      "modern": "గృతిను",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కలితవృత్త",
+      "modern": "కలితవృత్త",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పదుమూఁట",
+      "modern": "పదుమూట",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "విశ్రమమొప్పినన్",
+      "modern": "విశ్రమమొప్పినను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భుజగంబగున్",
+      "modern": "భుజగంబగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కదియంగమూఁడుసజముల్",
+      "modern": "కదియంగమూడుసజముల్",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రీతిన్",
+      "modern": "రీతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భాదిరనత్రయంబు",
+      "modern": "భాదిరనత్రయము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "విశ్వనృపతీ",
+      "modern": "విశ్వనృపతీ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సాధ్వియగున్",
+      "modern": "సాధ్వియగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సారెకుఁ",
+      "modern": "సారెకు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వెలయున్",
+      "modern": "వెలయును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నటలగమున్",
+      "modern": "నటలగమును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మలనగిరిత్రయమహితయతుల్దగిమయలజవృత్తము",
+      "modern": "మలనగిరిత్రయమహితయతుల్దగిమయలజవృత్తము",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మహివెలయున్",
+      "modern": "మహివెలయును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "లెనయఁగ",
+      "modern": "లెనయగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "లాక్షణియనఁదగునతులితమదనవిలాసలలితగుణగణజలధీ",
+      "modern": "లాక్షణియనదగునతులితమదనవిలాసలలితగుణగణజలధీ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నెరపన్",
+      "modern": "నెరపను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నెలవులన్",
+      "modern": "నెలవులను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సురలతఁ",
+      "modern": "సురలత",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "విచిత్రంబునందున్",
+      "modern": "విచిత్రంబునందును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రుచించున్",
+      "modern": "రుచించును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సురుచిరమయ్యెన్",
+      "modern": "సురుచిరమయ్యెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జస్థగంబునన్",
+      "modern": "జస్థగంబునను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "డీయెడన్",
+      "modern": "డీయెడను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "కుమారలలితకున్",
+      "modern": "కుమారలలితకును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సమానికిన్",
+      "modern": "సమానికిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మృడవిశ్రామంబవలన్",
+      "modern": "మృడవిశ్రామంబవలను",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మెఱిసినయంత",
+      "modern": "మెరిసినయంత",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "శృంగారాఖ్యఁ",
+      "modern": "శృంగారాఖ్య",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జెలంగున్",
+      "modern": "జెలంగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "యుక్తిన్",
+      "modern": "యుక్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "భానులఁ",
+      "modern": "భానుల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "విజయమగున్",
+      "modern": "విజయమగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "సననగములతోన్",
+      "modern": "సననగములతోను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నిర్వదియొకటన్",
+      "modern": "నిర్వదియొకటను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ననభసతననయగప్రాప్తిన్",
+      "modern": "ననభసతననయగప్రాప్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రుద్రప్రౌఢినిఁ",
+      "modern": "రుద్రప్రౌఢిని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బందొమ్మిదిటన్",
+      "modern": "బందొమ్మిదిటను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జకారములున్",
+      "modern": "జకారములును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "బ్రభువృత్తమగున్",
+      "modern": "బ్రభువృత్తమగును",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "పటుతరమృదంగోద్యత్",
+      "modern": "పటుతరమృదంగోద్యత్",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నిచయకృతసాహాయ్యున్",
+      "modern": "నిచయకృతసాహాయ్యును",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "ప్రాక్సృష్టిన్",
+      "modern": "ప్రాక్సృష్టిను",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "జలజభవకృత",
+      "modern": "జలజభవకృత",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మహాధాయ్యున్",
+      "modern": "మహాధాయ్యును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "చెలువలరినన్",
+      "modern": "చెలువలరినను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "విభుఁడు",
+      "modern": "విభుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రంగనృపతి",
+      "modern": "రంగనృపతి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "వసుమతిఁ",
+      "modern": "వసుమతి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "రవియతిన్",
+      "modern": "రవియతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "నభరననారలన్",
+      "modern": "నభరననారలను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "దళితవిమతనృపాలకా",
+      "modern": "దళితవిమతనృపాలకా",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "మలఁగి",
+      "modern": "మలగి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 2
+    },
+    {
+      "archaic": "తైలంబు",
+      "modern": "తైలము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మృగతృష్ణ",
+      "modern": "మృగతృష్ణ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కొమ్ము",
+      "modern": "కొము",
+      "categories": [
+        "classical -మ్ము → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నమృత",
+      "modern": "నమృత",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సమృద్ధి",
+      "modern": "సమృద్ధి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దేశంబు",
+      "modern": "దేశము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నృపులు",
+      "modern": "నృపులు",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భాగమ్ము",
+      "modern": "భాగము",
+      "categories": [
+        "classical -మ్ము → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ప్రావృష",
+      "modern": "ప్రావృష",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భృకుటీ",
+      "modern": "భృకుటీ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఖండంబు",
+      "modern": "ఖండము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "చింతనామృత",
+      "modern": "చింతనామృత",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నితరంబు",
+      "modern": "నితరము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఘంటాపథంబు",
+      "modern": "ఘంటాపథము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మధుపంబు",
+      "modern": "మధుపము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నర్కుఁడైన",
+      "modern": "నర్కుడైన",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దనర్చుచుండఁ",
+      "modern": "దనర్చుచుండ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యవ్వడిపంచమగణమునఁ",
+      "modern": "యవ్వడిపంచమగణమున",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సాఁగ",
+      "modern": "సాగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిద్దఱింద్రులును",
+      "modern": "నిద్దరింద్రులును",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఱమర",
+      "modern": "రమర",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రత్యంతభక్తిఁ",
+      "modern": "రత్యంతభక్తి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మధ్యాక్కరంబు",
+      "modern": "మధ్యాక్కరము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నొప్పారఁ",
+      "modern": "నొప్పార",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జగతిన్",
+      "modern": "జగతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిజమ్ము",
+      "modern": "నిజము",
+      "categories": [
+        "classical -మ్ము → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ననఁగఁ",
+      "modern": "ననగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "త్రితయంబు",
+      "modern": "త్రితయము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నింపుమీఱ",
+      "modern": "నింపుమీర",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సరసమధురార్ధములఁ",
+      "modern": "సరసమధురార్ధముల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మధురాక్కరంబు",
+      "modern": "మధురాక్కరము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వరుసఁ",
+      "modern": "వరుస",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యుగంబు",
+      "modern": "యుగము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కమలశత్రునితోఁ",
+      "modern": "కమలశత్రునితో",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నమరుఁ",
+      "modern": "నమరు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నర్థంబు",
+      "modern": "నర్థము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఇనుఁ",
+      "modern": "ఇను",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లిద్దఱును",
+      "modern": "లిద్దరును",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వనజవైరియుఁ",
+      "modern": "వనజవైరియు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గృత్తకైటభుని",
+      "modern": "గృత్తకైటభుని",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రనుచుఁ",
+      "modern": "రనుచు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెమకంగఁ",
+      "modern": "నెమకంగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిండిమీఱ",
+      "modern": "నిండిమీర",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిద్దఱింద్రులు",
+      "modern": "నిద్దరింద్రులు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మూఁ",
+      "modern": "మూ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సంస్కృతమున",
+      "modern": "సంస్కృతమున",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లోపలఁ",
+      "modern": "లోపల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యయుక్తంబు",
+      "modern": "యయుక్తము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జితదైత్యధీరుఁ",
+      "modern": "జితదైత్యధీరు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నీక్రియఁ",
+      "modern": "నీక్రియ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "పరఁగఁ",
+      "modern": "పరగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నినుఁ",
+      "modern": "నిను",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యొక్కొక్కచరణంబుఁ",
+      "modern": "యొక్కొక్కచరణంబు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నలరుఁ",
+      "modern": "నలరు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బద్మోదరుఁ",
+      "modern": "బద్మోదరు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బుణ్యవర్తనుఁ",
+      "modern": "బుణ్యవర్తను",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మఁట",
+      "modern": "మట",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "డఁట",
+      "modern": "డట",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మగునఁట",
+      "modern": "మగునట",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వేఱొండు",
+      "modern": "వేరొండు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బలుకఁగ",
+      "modern": "బలుకగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లోకస్థులుఁ",
+      "modern": "లోకస్థులు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దెగినఁ",
+      "modern": "దెగిన",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కాకృతి",
+      "modern": "కాకృతి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వెలుఁగు",
+      "modern": "వెలుగు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సేవింతున్",
+      "modern": "సేవింతును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యెడఁ",
+      "modern": "యెడ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గలఁడు",
+      "modern": "గలడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గలఁడో",
+      "modern": "గలడో",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లేఁడో",
+      "modern": "లేడో",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రవిఁ",
+      "modern": "రవి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మఱియొకటి",
+      "modern": "మరియొకటి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "డాఁగెన్",
+      "modern": "డాగెను",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మకరాలయమునఁ",
+      "modern": "మకరాలయమున",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దిరిగెఁడు",
+      "modern": "దిరిగెడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మఱువున",
+      "modern": "మరువున",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కరిగెన్",
+      "modern": "కరిగెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లేఁ",
+      "modern": "లే",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కలఁడు",
+      "modern": "కలడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కొఱలి",
+      "modern": "కొరలి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "పాఱఁగా",
+      "modern": "పారగా",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నింద్రుఁ",
+      "modern": "నింద్రు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "డంకుశమునఁ",
+      "modern": "డంకుశమున",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిల్పుచున్",
+      "modern": "నిల్పుచును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కరమునన్",
+      "modern": "కరమునను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఋజత",
+      "modern": "ఋజత",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మీఱ",
+      "modern": "మీర",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిమిఱె",
+      "modern": "నిమిరె",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మెఱసి",
+      "modern": "మెరసి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "క్రమ్మఱన్",
+      "modern": "క్రమ్మరను",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "చారుదేష్ణుఁ",
+      "modern": "చారుదేష్ణు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మేర్పడన్",
+      "modern": "మేర్పడను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దారుణప్రతాపసాల్వదండనాథమండలిన్",
+      "modern": "దారుణప్రతాపసాల్వదండనాథమండలిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రేఁగినట్లు",
+      "modern": "రేగినట్లు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యార్చినన్",
+      "modern": "యార్చినను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తేజులున్",
+      "modern": "తేజులును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "చుండఁ",
+      "modern": "చుండ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సవితృవర్గమును",
+      "modern": "సవితృవర్గమును",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నొక్కగురుఁడు",
+      "modern": "నొక్కగురుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భజింపఁగా",
+      "modern": "భజింపగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రచ్యుతున్",
+      "modern": "రచ్యుతును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లోనఁ",
+      "modern": "లోన",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దలఁతు",
+      "modern": "దలతు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దారుణంబు",
+      "modern": "దారుణము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వాకునకుఁ",
+      "modern": "వాకునకు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తేరనోపఁ",
+      "modern": "తేరనోప",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గడఁగి",
+      "modern": "గడగి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యనినఁ",
+      "modern": "యనిన",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఘనుఁ",
+      "modern": "ఘను",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నాలుగుఁగూర్చి",
+      "modern": "నాలుగుగూర్చి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మూఁడెడలను",
+      "modern": "మూడెడలను",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మూఁడవగణవర్ణంబు",
+      "modern": "మూడవగణవర్ణము",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "విశ్వనృపతికి",
+      "modern": "విశ్వనృపతికి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నింపుసొంపారుఁ",
+      "modern": "నింపుసొంపారు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తగఁ",
+      "modern": "తగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దంపెడిచోటఁ",
+      "modern": "దంపెడిచోట",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సొంపుదనరుఁ",
+      "modern": "సొంపుదనరు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యంత్రమత్స్యంబు",
+      "modern": "యంత్రమత్స్యము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వాఁడ",
+      "modern": "వాడ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భావజప్రతిముఁ",
+      "modern": "భావజప్రతిము",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "డిబ్బాలకుఁ",
+      "modern": "డిబ్బాలకు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మునిశక్తిఁ",
+      "modern": "మునిశక్తి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రిప్డుగావింపుఁ",
+      "modern": "రిప్డుగావింపు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లలితయశంబుఁ",
+      "modern": "లలితయశంబు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గల్యాణంబుఁ",
+      "modern": "గల్యాణంబు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ధరణీశుఁ",
+      "modern": "ధరణీశు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "డుద్యతదండుఁ",
+      "modern": "డుద్యతదండు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దండవిధానంబుఁ",
+      "modern": "దండవిధానంబు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "చరితులఁగా",
+      "modern": "చరితులగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సద్వృత్తుఁ",
+      "modern": "సద్వృత్తు",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నరిమిత్రవర్జితుఁ",
+      "modern": "నరిమిత్రవర్జితు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మారెనీజీవితమ్ము",
+      "modern": "మారెనీజీవితము",
+      "categories": [
+        "classical -మ్ము → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ద్యుపతులిద్దఱు",
+      "modern": "ద్యుపతులిద్దరు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కృపజూపవా",
+      "modern": "కృపజూపవా",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కొఱకిట",
+      "modern": "కొరకిట",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సరవిఁ",
+      "modern": "సరవి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మెఱియంగ",
+      "modern": "మెరియంగ",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిద్దఱి",
+      "modern": "నిద్దరి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ద్దఱు",
+      "modern": "ద్దరు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తెఱెఁగులన్",
+      "modern": "తెరెగులను",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)",
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "శశిఁగూడ",
+      "modern": "శశిగూడ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నర్థంబులన్",
+      "modern": "నర్థంబులను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెఱిఁ",
+      "modern": "నెరి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గ్రాలఁగా",
+      "modern": "గ్రాలగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దొఱఁగ",
+      "modern": "దొరగ",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వఱలుఁ",
+      "modern": "వరలు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వర్ణనంబు",
+      "modern": "వర్ణనము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మఱియును",
+      "modern": "మరియును",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తఱి",
+      "modern": "తరి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జిత్తజునిగురుఁ",
+      "modern": "జిత్తజునిగురు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "డనఁగ",
+      "modern": "డనగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జెలువుగఁ",
+      "modern": "జెలువుగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జతుర్భుజుఁడు",
+      "modern": "జతుర్భుజుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నతఁడు",
+      "modern": "నతడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దాఁగైకొన్న",
+      "modern": "దాగైకొన్న",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నందగోపాత్మజుఁడు",
+      "modern": "నందగోపాత్మజుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఇతనిఁ",
+      "modern": "ఇతని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గొల్చినఁ",
+      "modern": "గొల్చిన",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెసఁగు",
+      "modern": "నెసగు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నివ్విభుఁ",
+      "modern": "నివ్విభు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రెంటఁ",
+      "modern": "రెంట",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నంబుజోదరుఁ",
+      "modern": "నంబుజోదరు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దలంచెదఁ",
+      "modern": "దలంచెద",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ననిమిషాధిపలఘుయతినిడఁగ",
+      "modern": "ననిమిషాధిపలఘుయతినిడగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నలరువృషభగమనము",
+      "modern": "నలరువృషభగమనము",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిజయువతిఁ",
+      "modern": "నిజయువతి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కాయజునిఁ",
+      "modern": "కాయజుని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దనతనయుఁ",
+      "modern": "దనతనయు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెలమిఁ",
+      "modern": "నెలమి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దేవతలఁ",
+      "modern": "దేవతల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నుతిపాఠకులఁ",
+      "modern": "నుతిపాఠకుల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిరుమాఱులఘువుల",
+      "modern": "నిరుమారులఘువుల",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గణింపఁగ",
+      "modern": "గణింపగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "చేఁ",
+      "modern": "చే",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నృప",
+      "modern": "నృప",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "శ్రీవనితాధిపుఁ",
+      "modern": "శ్రీవనితాధిపు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భజింపుఁడు",
+      "modern": "భజింపుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భక్తిఁ",
+      "modern": "భక్తి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దలంపుఁడు",
+      "modern": "దలంపుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నాల్గిటఁ",
+      "modern": "నాల్గిట",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యనుఁచు",
+      "modern": "యనుచు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కృష్ణుఁ",
+      "modern": "కృష్ణు",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దేశభాషణములఁ",
+      "modern": "దేశభాషణముల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ద్విగుణతురగవల్గనమునఁ",
+      "modern": "ద్విగుణతురగవల్గనమున",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "విజయమంగళంబు",
+      "modern": "విజయమంగళము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తీయచెఱకు",
+      "modern": "తీయచెరకు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మృదువుగ",
+      "modern": "మృదువుగ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వృష్టియు",
+      "modern": "వృష్టియు",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "హనచతుష్టయంబు",
+      "modern": "హనచతుష్టయము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఋతుల",
+      "modern": "ఋతుల",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గృతులఁ",
+      "modern": "గృతుల",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సదృశ",
+      "modern": "సదృశ",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సౌహృదానుగుణ్య",
+      "modern": "సౌహృదానుగుణ్య",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కృతప్రియా",
+      "modern": "కృతప్రియా",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కూర్చొనినన్",
+      "modern": "కూర్చొనినను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రానీకన్",
+      "modern": "రానీకను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రతదేశగౌరవంబురంజిలెన్",
+      "modern": "రతదేశగౌరవంబురంజిలెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తృప్తాత్ములయ్యిగొనితీరైనగుమ్మిడులదీవించుభూసురగణం",
+      "modern": "తృప్తాత్ములయ్యిగొనితీరైనగుమ్మిడులదీవించుభూసురగణం",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గుప్తంబులైజనినగోత్రీకులన్ఋణముగొమ్మంచుతర్పణదినం",
+      "modern": "గుప్తంబులైజనినగోత్రీకులన్ఋణముగొమ్మంచుతర్పణదినం",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "క్షిప్తానకుందుమదిసిద్ధందినాత్మగనికృత్స్నమ్ము",
+      "modern": "క్షిప్తానకుందుమదిసిద్ధందినాత్మగనికృత్స్నము",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "classical -మ్ము → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కృష్ణునిపరం",
+      "modern": "కృష్ణునిపరం",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "హృదయమున",
+      "modern": "హృదయమున",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సహృదయునకు",
+      "modern": "సహృదయునకు",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కృపనిడి",
+      "modern": "కృపనిడి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "చక్రహస్తునిఁ",
+      "modern": "చక్రహస్తుని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కుంభినీధవుఁ",
+      "modern": "కుంభినీధవు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నిర్గుణబ్రహ్మంబు",
+      "modern": "నిర్గుణబ్రహ్మము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నివృత్తి",
+      "modern": "నివృత్తి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నమందవృష్టిఁ",
+      "modern": "నమందవృష్టి",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గ్రందుకొనుఁ",
+      "modern": "గ్రందుకొను",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మందలింపఁ",
+      "modern": "మందలింప",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భద్రమగుఁగాక",
+      "modern": "భద్రమగుగాక",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెఱిఁగింపు",
+      "modern": "నెరిగింపు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వాంఛితంబు",
+      "modern": "వాంఛితము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దేవదేవుఁడ",
+      "modern": "దేవదేవుడ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "శివునిఁ",
+      "modern": "శివుని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బూజింపఁడేని",
+      "modern": "బూజింపడేని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నుడువఁడేని",
+      "modern": "నుడువడేని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సత్యంబు",
+      "modern": "సత్యము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లోనుగాఁ",
+      "modern": "లోనుగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దలఁపఁడేనిఁ",
+      "modern": "దలపడేని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నేటికిఁ",
+      "modern": "నేటికి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కడుపుఁ",
+      "modern": "కడుపు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గోశంబు",
+      "modern": "గోశము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వీక్షింపవలయుఁ",
+      "modern": "వీక్షింపవలయు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నాలింపఁజనును",
+      "modern": "నాలింపజనును",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గోవిదులఁ",
+      "modern": "గోవిదుల",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సేయఁదగుఁ",
+      "modern": "సేయదగు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెఱుఁగనిచో",
+      "modern": "నెరుగనిచో",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)",
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నేరమెంచఁగూడ",
+      "modern": "నేరమెంచగూడ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "పరిహృతసంగుఁడై",
+      "modern": "పరిహృతసంగుడై",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "విశాలరూపమందుఁ",
+      "modern": "విశాలరూపమందు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జిత్తముఁ",
+      "modern": "జిత్తము",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెఱపి",
+      "modern": "నెరపి",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బుధుఁడు",
+      "modern": "బుధుడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యేఁగెనేని",
+      "modern": "యేగెనేని",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రాఁడు",
+      "modern": "రాడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లైనఁ",
+      "modern": "లైన",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జడ్డుఁదనము",
+      "modern": "జడ్డుదనము",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రేఫంబులున్",
+      "modern": "రేఫంబులును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నమ్మూఁడు",
+      "modern": "నమ్మూడు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తిగాఁ",
+      "modern": "తిగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ప్రఘోషకున్",
+      "modern": "ప్రఘోషకును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యర్థంబునఁ",
+      "modern": "యర్థంబున",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గ్రాలంగఁ",
+      "modern": "గ్రాలంగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దాయత్తజగానియుక్తిన్",
+      "modern": "దాయత్తజగానియుక్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సమీహితాఖ్యన్",
+      "modern": "సమీహితాఖ్యను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జతుర్థకాంఘ్రిన్",
+      "modern": "జతుర్థకాంఘ్రిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గారాముతోఁ",
+      "modern": "గారాముతో",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వరాంగిన్",
+      "modern": "వరాంగిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మూఁడవయంఘ్రి",
+      "modern": "మూడవయంఘ్రి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మనజరగంబులుండఁగాఁ",
+      "modern": "మనజరగంబులుండగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జభసజగంబు",
+      "modern": "జభసజగము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ధృతిం",
+      "modern": "ధృతిం",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నతిస్పష్టమైనన్",
+      "modern": "నతిస్పష్టమైనను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఖ్యాతాసక్తిన్",
+      "modern": "ఖ్యాతాసక్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తృతీయాంఘ్రినొప్పన్",
+      "modern": "తృతీయాంఘ్రినొప్పను",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బరఁగి",
+      "modern": "బరగి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సెందన్",
+      "modern": "సెందను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భభాగగసంగతిచేతన్",
+      "modern": "భభాగగసంగతిచేతను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మాదిన్",
+      "modern": "మాదిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గూర్పఁ",
+      "modern": "గూర్ప",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ద్రుంచెన్",
+      "modern": "ద్రుంచెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దానొప్పగెల్చెన్",
+      "modern": "దానొప్పగెల్చెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సూనున్",
+      "modern": "సూనును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "డితఁ",
+      "modern": "డిత",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మెచ్చన్",
+      "modern": "మెచ్చను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మైనసకారచతుష్కముతోఁ",
+      "modern": "మైనసకారచతుష్కముతో",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "హరవృత్తము",
+      "modern": "హరవృత్తము",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జభసజస్థగస్థితిన్",
+      "modern": "జభసజస్థగస్థితిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "న్వెలుంగఁ",
+      "modern": "న్వెలుంగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మొప్పగున్",
+      "modern": "మొప్పగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వనిన్",
+      "modern": "వనిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వియోగినిన్",
+      "modern": "వియోగినిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సజసాగణావలిఁ",
+      "modern": "సజసాగణావలి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యజితప్రతాపచెలువారుఁ",
+      "modern": "యజితప్రతాపచెలువారు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "పారఁగ",
+      "modern": "పారగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యటసామున్",
+      "modern": "యటసామును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "విన్మసజంబు",
+      "modern": "విన్మసజము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నంగజాస్త్రమున్",
+      "modern": "నంగజాస్త్రమును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బొంపిరివోవన్",
+      "modern": "బొంపిరివోవను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జానారన్మసజంబు",
+      "modern": "జానారన్మసజము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మనోహరంబు",
+      "modern": "మనోహరము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రెండవఘ్రిన్",
+      "modern": "రెండవఘ్రిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సజజంబు",
+      "modern": "సజజము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రప్రయుక్తయంబున్",
+      "modern": "రప్రయుక్తయంబును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ప్రథమపదమునందుఁ",
+      "modern": "ప్రథమపదమునందు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బైసగంబునందున్",
+      "modern": "బైసగంబునందును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గథితననరజంబు",
+      "modern": "గథితననరజము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గద్వయంబుఁ",
+      "modern": "గద్వయంబు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "భువిన్",
+      "modern": "భువిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ల్ప్రకటయతిన్",
+      "modern": "ల్ప్రకటయతిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సారంబు",
+      "modern": "సారము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నుద్యత్తతజల్గగంబున్",
+      "modern": "నుద్యత్తతజల్గగంబును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బూరింపంగాఁ",
+      "modern": "బూరింపంగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రెంటన్",
+      "modern": "రెంటను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గానంగఁదాజస్థ",
+      "modern": "గానంగదాజస్థ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "గగప్రసక్తిన్",
+      "modern": "గగప్రసక్తిను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "సంజ్ఞమయ్యెన్",
+      "modern": "సంజ్ఞమయ్యెను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జండవృష్టాఖ్యతో",
+      "modern": "జండవృష్టాఖ్యతో",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నర్ణమన్",
+      "modern": "నర్ణమను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ననలమీఁదటం",
+      "modern": "ననలమీదటం",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "ఋతులఘువులు",
+      "modern": "ఋతులఘువులు",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వ్యాళనామంబుతోఁ",
+      "modern": "వ్యాళనామంబుతో",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రసలఘువులమీఁదఁబంద్రేడురేఫల్",
+      "modern": "రసలఘువులమీదబంద్రేడురేఫల్",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "రేఫయున్రేఫలీరాఱు",
+      "modern": "రేఫయున్రేఫలీరారు",
+      "categories": [
+        "śakaṭarēpha (ఱ → ర)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెన్నఁబధ్నాల్గు",
+      "modern": "నెన్నబధ్నాల్గు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "క్రమంబొప్పఁగా",
+      "modern": "క్రమంబొప్పగా",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నుండినన్శంఖమన్",
+      "modern": "నుండినన్శంఖమను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నందంబగున్",
+      "modern": "నందంబగును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "శాంఖహస్తాంఘ్రినీరేజభృంగాయమానాఘనా",
+      "modern": "శాంఖహస్తాంఘ్రినీరేజభృంగాయమానాఘనా",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "చోటన్",
+      "modern": "చోటను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కృతినాదిసనహంబులొండేంబ్రకల్పించి",
+      "modern": "కృతినాదిసనహంబులొండేంబ్రకల్పించి",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యామీఁదనెల్లందకారప్రధానంబు",
+      "modern": "యామీదనెల్లందకారప్రధానము",
+      "categories": [
+        "arasunna (ఁ/ఀ)",
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కస్తూరిరేఖాసమాలంకృతోరస్క",
+      "modern": "కస్తూరిరేఖాసమాలంకృతోరస్క",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నెల్లచోటన్",
+      "modern": "నెల్లచోటను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "లెల్లన్",
+      "modern": "లెల్లను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దకారంబు",
+      "modern": "దకారము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "వెల్లన్",
+      "modern": "వెల్లను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జేసినన్",
+      "modern": "జేసినను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "యున్",
+      "modern": "యును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "తున్",
+      "modern": "తును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కృష్ణునిన్",
+      "modern": "కృష్ణునిను",
+      "categories": [
+        "vocalic ṛ/ṝ",
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "శ్రామంబున్",
+      "modern": "శ్రామంబును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మసజంబు",
+      "modern": "మసజము",
+      "categories": [
+        "classical -ంబు → -ము"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "నంచున్",
+      "modern": "నంచును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "పల్కుఁ",
+      "modern": "పల్కు",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మయూరసారిఁ",
+      "modern": "మయూరసారి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "జెప్పున్",
+      "modern": "జెప్పును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మత్తావృత్తంబగు",
+      "modern": "మత్తావృత్తంబగు",
+      "categories": [
+        "vocalic ṛ/ṝ"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మహిఁ",
+      "modern": "మహి",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "శ్రీమనస్సరసీరుహమిత్రున్",
+      "modern": "శ్రీమనస్సరసీరుహమిత్రును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "మొప్పఁగ",
+      "modern": "మొప్పగ",
+      "categories": [
+        "arasunna (ఁ/ఀ)"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బేర్కొనుచోటన్",
+      "modern": "బేర్కొనుచోటను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "కోమలంబులగున్మణిరంగన్",
+      "modern": "కోమలంబులగున్మణిరంగను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "దూర్వనుమేయన్",
+      "modern": "దూర్వనుమేయను",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "పాతరలాడున్",
+      "modern": "పాతరలాడును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    },
+    {
+      "archaic": "బుత్రున్",
+      "modern": "బుత్రును",
+      "categories": [
+        "druta -న్"
+      ],
+      "count": 1
+    }
+  ],
+  "tatsama_stems": [
+    "నమస్తే",
+    "శ్రీ",
+    "కృష్ణయ్యా",
+    "బుద్ధి",
+    "నమః",
+    "బుధులు",
+    "ద్విపద",
+    "నాకాశమున",
+    "విభవ",
+    "శిరము",
+    "రంగేంద్రా",
+    "న్నభర",
+    "స్వరయతి",
+    "ప్రభాఖ్యం",
+    "న్నభాశి",
+    "తభల్",
+    "నజభయల్",
+    "వృత్తము",
+    "రంగనృపతీ",
+    "భకారములుం",
+    "నశ్వగతిన్",
+    "భరనభనలగల్",
+    "సజసాస్వలౌ",
+    "సింహరేఖ",
+    "ధిమిత",
+    "ధిమిక",
+    "ఘటిత",
+    "కృష్ణ",
+    "ప్రసాద్",
+    "పూర్ణ",
+    "నడురాత్రి",
+    "త్రిపద",
+    "ప్రేమ",
+    "సుధల",
+    "ధృతి",
+    "రేఫయున్",
+    "రేఫల్",
+    "క్షితి",
+    "షడ్యతిన్",
+    "శైల",
+    "గృతులన్",
+    "భరత",
+    "భవహర",
+    "గాథ",
+    "స్ఫురిత",
+    "సూర్యుండు",
+    "ప్రాస",
+    "నింద్రులు",
+    "కృతుల",
+    "ద్విపదకుఁ",
+    "భజన",
+    "నిర్మించి",
+    "ధర్మ",
+    "చంద్రుడు",
+    "ఫలము",
+    "గృతి",
+    "ఘోర",
+    "సమస్త",
+    "వివిధ",
+    "సాధు",
+    "మనోజ్ఞ",
+    "భక్త",
+    "కమలాక్షు",
+    "శ్రీనాథు",
+    "వర్ణించు",
+    "శేషశాయికి",
+    "విష్ణు",
+    "మధువైరిఁ",
+    "భగవంతు",
+    "ఫాలాక్షుఁ",
+    "బాశుపతము",
+    "దేవేంద్రు",
+    "క్షితిపతి",
+    "ప్రశ్న",
+    "సిద్ధంబు",
+    "రఖిలశుభద",
+    "ముఖ్యం",
+    "యఖిల",
+    "లేశమైన",
+    "రాత్రి",
+    "ప్రాణంబు",
+    "నాభితలముఁ",
+    "క్కర్ణ",
+    "జలధిసుత",
+    "కుచకలశ",
+    "మృగమద",
+    "నిజహృదయ",
+    "ధరణిభరణ",
+    "కటిఘటిత",
+    "భుజగరిపు",
+    "మృగమదము",
+    "నధరపుటము",
+    "హృదయ",
+    "వృత్తం",
+    "రమేశ",
+    "వృత్త",
+    "గృష్ణా",
+    "దక్షుండు",
+    "ధీరుం",
+    "సౌఖ్యమ్ము",
+    "సంభవయతిన్",
+    "నేత్రా",
+    "భజింతున్",
+    "భావింపంగా",
+    "ధరన్",
+    "ధరిత్రిన్",
+    "భువి",
+    "సమాఖ్యన్",
+    "ప్రజిత",
+    "ననభాగల",
+    "రంగనృపా",
+    "రంగేశ్వర",
+    "భక్తిన్",
+    "రననభతతి",
+    "భారసవంబుల",
+    "పేర్మిని",
+    "దైతేయభంజన",
+    "మదనాఖ్య",
+    "భూమి",
+    "జరేఫలున్",
+    "సజభాస",
+    "రంగనృపాల",
+    "రాభ",
+    "రంగభూవరా",
+    "దశమయతియు",
+    "భసలును",
+    "నభవయతి",
+    "స్థితియు",
+    "చారుభసన",
+    "భూరిజన",
+    "దిశా",
+    "శుభికా",
+    "దిశాయతిన్",
+    "నాథ",
+    "వధూమణి",
+    "శూరుఁ",
+    "డధికుం",
+    "భూతిలకం",
+    "భారసంబుల",
+    "దీనదశన్",
+    "భీషణ",
+    "పరిఘట్టిత",
+    "ఖురాగ్ర",
+    "శల్యమైన్",
+    "స్త్రీరూ",
+    "ధరం",
+    "గృతిన్",
+    "ప్రణుత",
+    "కలితవృత్త",
+    "నభల్",
+    "నభరసవముల్",
+    "ఘనవజారత",
+    "సిద్ధి",
+    "విశ్రమా",
+    "శ్రయమగు",
+    "విశారదా",
+    "భద్రిణికి",
+    "మేరునగధీర",
+    "సనాథ",
+    "క్ష్మాధర",
+    "భజల్",
+    "సనభజల్",
+    "ద్రయోదశ",
+    "సప్తదశ",
+    "మధు",
+    "భసలము",
+    "స్వ",
+    "భాసుర",
+    "భసగల్",
+    "స్వస్థ",
+    "సద్విభూతి",
+    "రస్థ",
+    "రఘూత్తమం",
+    "క్షీణ",
+    "భతంబుల్",
+    "సతయభనననయ",
+    "భానులఁ",
+    "రంగాధిప",
+    "భసభతనల్",
+    "శ్రీహరిసమ",
+    "రంగాధిపతీ",
+    "చతురశఫరి",
+    "శకుని",
+    "జలజభవకృత",
+    "నుతిభరిత",
+    "నభనభల్",
+    "విభుఁడు",
+    "రంగనృపతి",
+    "ప్రబలు",
+    "మృగతృష్ణ",
+    "మూర్ఖుల",
+    "నమృత",
+    "మేఘు",
+    "డుద్ధతులు",
+    "సమృద్ధి",
+    "దేశంబు",
+    "వల్లభుండ",
+    "నృపులు",
+    "దేశభాష",
+    "భాగమ్ము",
+    "ప్రావృష",
+    "ద్విగుణ",
+    "రోష",
+    "ధాటీ",
+    "విఘటిత",
+    "ప్రకట",
+    "ధూర్జటి",
+    "భృకుటీ",
+    "ముద్విగ్న",
+    "ఖండంబు",
+    "భాగవతమట",
+    "విభుండు",
+    "భద్రుండట",
+    "చింతనామృత",
+    "విశేష",
+    "గుణశీల",
+    "ఘనాఘన",
+    "ఘంటికా",
+    "ఘంటాపథంబు",
+    "శక్రచా",
+    "శార్దూల",
+    "భూరి",
+    "ఝంఝా",
+    "ఛ్ఛతకోటి",
+    "భేతాళ",
+    "లుంఠన",
+    "రుద్రభూమి",
+    "కహార్య",
+    "మధుపంబు",
+    "నిర్మల",
+    "ఖాదియై",
+    "పూర్ణేందు",
+    "చంద్రికా",
+    "సాంద్ర",
+    "రార్యు",
+    "ప్రాసవడి",
+    "మధ్య",
+    "విధము",
+    "చండాంశు",
+    "విధముల",
+    "భార్యయెడ",
+    "రవిసుధాకర",
+    "రవికులేశ",
+    "ధరిత్రి",
+    "భయత్రాత",
+    "లనఘ",
+    "బురుషున",
+    "త్రితయంబు",
+    "ధవళ",
+    "భానుయుతి",
+    "విశ్రాంతి",
+    "సంశయమ్మిం",
+    "సద్భావాలు",
+    "స్వర్ణమయ",
+    "సంధ్య",
+    "వర్ణముల",
+    "చిత్ర",
+    "వైభవమ్మై",
+    "కర్ణములు",
+    "సుఖ",
+    "నర్థంబు",
+    "నతిశయిల్ల",
+    "నింద్రు",
+    "వైభవ",
+    "శంబరు",
+    "నారూఢి",
+    "దుర్గభూమి",
+    "భారంబుగా",
+    "జగతీధరుని",
+    "ఇంద్ర",
+    "చంద్రాస్య",
+    "ద్విపదకు",
+    "భాషలను",
+    "సంధిల",
+    "నేకశబ్ద",
+    "ఇంద్రులు",
+    "సాంద్రమై",
+    "ధీరోత్త",
+    "భాగవత",
+    "రామభద్రుం",
+    "లోకేశులు",
+    "కాకృతి",
+    "ధనదు",
+    "కూర్మరాజు",
+    "నింద్రుఁ",
+    "డంకుశమునఁ",
+    "నిర్ణ",
+    "యార్ద్ర",
+    "ఋజత",
+    "నిశాత",
+    "కాశమాన",
+    "ధీమతుల్",
+    "సాహచర్య",
+    "భజింపఁగా",
+    "ప్రొద్దు",
+    "ఘనుఁ",
+    "నివ్విధి",
+    "ఘనతర",
+    "కార్ముక",
+    "ధరణీశుఁ",
+    "రక్షించి",
+    "దండభీతి",
+    "సమబుద్ధి",
+    "మహీవల్లభు",
+    "పరవశంబిడక",
+    "సుధలు",
+    "త్రిపదికి",
+    "నొకయంఘ్రి",
+    "కృపజూపవా",
+    "ధీరాత్మ",
+    "ధారాళముగ",
+    "ధన్య",
+    "శశిఁగూడ",
+    "షట్పదరీతి",
+    "వర్ణనంబు",
+    "భువనసువన",
+    "యాగభాగ",
+    "టాక్షజిత",
+    "త్రాడు",
+    "శ్రీకి",
+    "శేషశయనుం",
+    "నివ్విభుఁ",
+    "జయభద్రరగడ",
+    "భగణములు",
+    "భానుస",
+    "శ్రీయువతి",
+    "ప్రకటగతి",
+    "శ్రుతుల",
+    "లఘువిరతి",
+    "శరది",
+    "ద్విరదగతి",
+    "భజింతు",
+    "నతిశయ",
+    "నృప",
+    "లఘుయతి",
+    "భజింపుఁడు",
+    "భావజ",
+    "భక్తిఁ",
+    "గగనలభసలను",
+    "మధురగతి",
+    "శ్రీధరాయ",
+    "భక్తలోక",
+    "శైలదళన",
+    "కేశవాయ",
+    "నమోఽస్తు",
+    "కృష్ణుఁ",
+    "మృదువుగ",
+    "వృష్టియు",
+    "ఋతుల",
+    "గృతులఁ",
+    "హయప్రచార",
+    "దశరథావనీశ",
+    "నిశిత",
+    "లఘుప్రయోగ",
+    "దశన",
+    "గాధిసూను",
+    "కోమలేక్షు",
+    "సదృశ",
+    "శంభు",
+    "భంగ",
+    "భూమిజా",
+    "పరశురామ",
+    "విధుత",
+    "రాజ్యభోగ",
+    "ఫలిత",
+    "ప్రదాన",
+    "విరాధ",
+    "వినాశ",
+    "నివేశ",
+    "నిశాచరీ",
+    "కృతప్రియా",
+    "ఖరాది",
+    "విబుధ",
+    "ధారి",
+    "కబంధ",
+    "శబరికా",
+    "ఫలోపహార",
+    "సఫలితార్క",
+    "సఖ్య",
+    "శరణ",
+    "పర్వతౌఘ",
+    "బంధ",
+    "సింధు",
+    "పంక్తికంఠ",
+    "కంఠ",
+    "చరిత్ర",
+    "లవిత్ర",
+    "నేత్ర",
+    "గాత్ర",
+    "వితీర్ణ",
+    "యశోఽభిరామ",
+    "ధామ",
+    "రౌద్ర",
+    "వినిద్ర",
+    "నిఖిల",
+    "సముద్ర",
+    "రామభద్ర",
+    "ఖ్యాతిగ",
+    "శ్రీరఘు",
+    "ప్రపం",
+    "ప్రస",
+    "కలశ",
+    "జలధి",
+    "దశరథుని",
+    "నశికి",
+    "హృదయమున",
+    "ప్రియ",
+    "సహృదయునకు",
+    "శమనునకు",
+    "భయములను",
+    "పురుషునకు",
+    "సఖునకు",
+    "భగవతి",
+    "కృపనిడి",
+    "సుమధురముగ",
+    "విధముగ",
+    "సుధి",
+    "విధినిషేధ",
+    "నివృత్తి",
+    "మానవేంద్ర",
+    "సముద్ధూత",
+    "కాభీల",
+    "జలధరములు",
+    "పద్మగర్భ",
+    "వాంఛితంబు",
+    "దర్శనం",
+    "బవధి",
+    "కనఘ",
+    "శివునిఁ",
+    "క్షితిని",
+    "గోశంబు",
+    "బ్రశ్న",
+    "భావి",
+    "శుభము",
+    "సాంఖ్య",
+    "భూవరేంద్ర",
+    "బుధుఁడు",
+    "భాగవతులు",
+    "పథమున",
+    "సంశయము",
+    "కల్పశతము",
+    "గౌరవేంద్ర",
+    "ధనము",
+    "ముఖ్య",
+    "నీశ్వ",
+    "యర్థంబునఁ",
+    "ధురం",
+    "ఖ్యాతశ్రీ",
+    "జభసజగంబు",
+    "ధృతిం",
+    "రతిప్రియం",
+    "ద్వితీయాం",
+    "శరభక్రీడ",
+    "ధాత్రి",
+    "భమంబుల్",
+    "గోత్రధరా",
+    "చిత్రగతిం",
+    "ద్రుంచెన్",
+    "క్ష్మారాజ",
+    "ద్ధుర",
+    "హరవృత్తము",
+    "నద్రిధరా",
+    "చళుక్యభూప",
+    "మధుమాసపు",
+    "సుధతో",
+    "నూతనశోభ",
+    "నభా",
+    "నర్థంబై",
+    "శౌరీ",
+    "యారూఢం",
+    "గస్థితం",
+    "రథగమన",
+    "ప్రథితం",
+    "గద్వయంబుఁ",
+    "భువిన్",
+    "బాణప్రహరా",
+    "తజనభస",
+    "వేణుధర",
+    "నర్ణమన్",
+    "బర్ణవం",
+    "గిరిశ",
+    "పాపౌఘనాశా",
+    "నమస్తేనమః",
+    "గిరిశా",
+    "దేవదేవేశ",
+    "భక్తుండ",
+    "శాయీ",
+    "విద్వాంసు",
+    "శ్రీకంఠ",
+    "లోకేశ",
+    "ప్రియా",
+    "చంద్రధారీ",
+    "మధుమధన",
+    "బ్రభూ",
+    "శ్రీం",
+    "యశోదసూను",
+    "భాతిగా",
+    "సస్ఫురిత",
+    "షణ్మితయతి",
+    "గార్యం",
+    "బుత్రున్",
+    "శ్రీరాజుం",
+    "స్ఫారంబై",
+    "ప్రణవం",
+    "భమసల్",
+    "సురశాఖిం",
+    "హృచ్ఛభ",
+    "వీధీన్",
+    "శ్రీపతీ",
+    "ధేనువుగా",
+    "శుభ",
+    "త్కర్మ",
+    "డత్థభుజా",
+    "కర్మఠుఁ",
+    "భోగలసితు",
+    "శంభుఁ",
+    "భోజమిత్ర",
+    "భోజ",
+    "శౌరిఁ",
+    "స్వాగత",
+    "షణ్మితి",
+    "మఖిల",
+    "శూరక",
+    "ర్మతతికి",
+    "గృతుల",
+    "చంద్రికన్",
+    "యాజ్ఞసేని",
+    "శ్యేని",
+    "స్ఫారమై",
+    "గవీంద్రా",
+    "ధారంబై",
+    "సంఘటింపన్",
+    "స్వే",
+    "భవానిన్",
+    "మభలేపారుఁ",
+    "దిశల్",
+    "బ్రస్తుతి",
+    "రథోద్ధతం",
+    "గృతులను",
+    "జంద్రికన్",
+    "శ్రామపుఁ",
+    "సంజ్ఞతఁ",
+    "భగగంబుల్",
+    "రథుల్",
+    "భక్తుల్",
+    "నుపస్థితం",
+    "స్తోకంబై",
+    "హేషలుగ",
+    "స్థిరమతి",
+    "త్రావి",
+    "సరఘా",
+    "ఝుమ్మని",
+    "స్వాతి",
+    "పధవిముక్త",
+    "ప్రాక్తన",
+    "శ్రీసూక్త",
+    "నీతాఖ్య",
+    "వృత్తరేచా",
+    "నుపేంద్ర",
+    "ఉపేంద్ర",
+    "వృత్తాంతం",
+    "బపేక్షన్",
+    "భావ",
+    "ధీశవా",
+    "జగద్ధేహ",
+    "క్షండలా",
+    "ప్రోవునన్",
+    "సుక్షణా",
+    "శాశ్వతయశా",
+    "భూదరయతిన్",
+    "నురుప్రభ",
+    "పయోధులివి",
+    "మానాథున్",
+    "నాథుం",
+    "ధరాబృ",
+    "విఘాతంబు",
+    "మభనమ",
+    "భూభృద్యతి",
+    "రేఫతోన్",
+    "గాకీర్ణ",
+    "పంకజనాభ",
+    "వంశస్థ",
+    "గర్భంబులు",
+    "భాతి",
+    "శార్",
+    "ఙ్గస",
+    "భరించున్",
+    "విశేషించి",
+    "చక్రధారీ",
+    "త్రిధామా",
+    "యుపేంద్రా",
+    "స్వయంభూ",
+    "పరేశా",
+    "హృషీకేశ",
+    "సహస్రాక్ష",
+    "ప్రాగ్వంశ",
+    "సంపృక్త",
+    "కృపాంభోధి",
+    "కుబ్జాకృ",
+    "తీశా",
+    "బ్రభు",
+    "గమలాధిపుం",
+    "శ్రుతి",
+    "నభారలన్",
+    "స్త",
+    "శుభయశః",
+    "వృత్తి",
+    "విభాతిన్",
+    "జగదీశ్వర",
+    "గాంత్రు",
+    "రష్టయతిన్",
+    "భ్రమణచటుల",
+    "సదృశా",
+    "తనుఘృణీ",
+    "ద్రెవ్విన",
+    "శకచమువుల్",
+    "శరభుఁడు",
+    "పృతన",
+    "జభంబులు",
+    "భోజాధీశుం",
+    "సంజ్ఞన్",
+    "ధనమంతయుం",
+    "మృతంబుఁ",
+    "శోకమను",
+    "కనకప్రభా",
+    "వనభూమి",
+    "బనిశమ్ము",
+    "ఖేచరము",
+    "భక్తిం",
+    "రామచంద్రా",
+    "రామభద్రా",
+    "సరసిజనాభ",
+    "భుజంగ",
+    "శరణము",
+    "పేర్మి",
+    "బ్రభాతము",
+    "ధాత్రిం",
+    "ద్రావి",
+    "భరేఫనభ",
+    "శతవలి",
+    "క్షమ",
+    "సాధ్యమౌ",
+    "స్వర్గ",
+    "భవదూరు",
+    "సభాసదులు",
+    "భీతిలేదు",
+    "గాధే",
+    "మృదుశ్రీ",
+    "ఋషి",
+    "వర్య",
+    "భ్రాజిత",
+    "జగద్వలయ",
+    "శ్రీనివాస",
+    "గృప",
+    "ప్రోవు",
+    "భూనుతంబు",
+    "రనభాగలఁ",
+    "కమలాక్షా",
+    "గృతులం",
+    "లక్షల్",
+    "నసంబాధన్",
+    "శ్రీరమ్య",
+    "భజామి",
+    "నీరజాక్ష",
+    "థేనువున్",
+    "దుర్మతీ",
+    "స్వామి",
+    "బాణసంధిగా",
+    "యాకృతుల్",
+    "జనిభృతమైన",
+    "నతిశయమై",
+    "క్షితిధరు",
+    "హృల్లతా",
+    "సుగంధ",
+    "ఋజు",
+    "కృత్రిమ",
+    "ద్ధాము",
+    "విస్తరింప",
+    "మణిభూషణ",
+    "మిభయతిన్",
+    "శుభదర్పణమ",
+    "దురాశా",
+    "భ్రములు",
+    "కృప",
+    "సుధ",
+    "హృదియు",
+    "తృళ్ళేను",
+    "నిష్ట",
+    "ధాతయున్",
+    "శోషితాం",
+    "బురాశి",
+    "వర్ధనాతి",
+    "మయూఖ",
+    "గుంఫనం",
+    "బద్మనాభ",
+    "కృతులఁ",
+    "కృతి",
+    "వివశమగుచు",
+    "భవయతు",
+    "వృత్తమూది",
+    "ప్రగుణిత",
+    "విశ్రమము",
+    "స్త్రీత్వ",
+    "యద్భుతం",
+    "మభనతతగా",
+    "మండితాశా",
+    "దోషములన్",
+    "సుఖినై",
+    "భజావల",
+    "మస్తకో",
+    "యనువృత్తం",
+    "భజింతుం",
+    "శిఖరిణి",
+    "భూసురేశుల",
+    "పృథ్వినాఁ",
+    "బృథ్విలో",
+    "లఘువులును",
+    "శదళ",
+    "బాధ",
+    "భంగిఁ",
+    "సంస్తుతి",
+    "ధన్యులై",
+    "భీతరా",
+    "భంగి",
+    "తద్విధంబు",
+    "భీరువు",
+    "శంఖమున్",
+    "రార్యులు",
+    "వృత్తమున్",
+    "భక్షణాశన్",
+    "శవానీక",
+    "క్రోధసం",
+    "బద్ధ",
+    "మధువ్రతా",
+    "చంద్రకళా",
+    "వృత్తంబు",
+    "సభం",
+    "డాఢ్యుఁడు",
+    "పాలనోద్భవ",
+    "నాశముల్",
+    "శూలి",
+    "సంజ్ఞలఁ",
+    "బ్రాకృత",
+    "నిరూఢుఁడై",
+    "శుకుఁడు",
+    "శుక",
+    "శుకములన్",
+    "ధరియించి",
+    "ధీనిధీ",
+    "ఖలుఁడు",
+    "భీతులన్",
+    "ఫలించె",
+    "ద్వసనలై",
+    "ముఖ",
+    "చంద్ర",
+    "చంద్రిక",
+    "మహాసుఖిన్",
+    "నభరంబులుం",
+    "రమానాథున్",
+    "నాథున్",
+    "కుంభకు",
+    "శరంబునన్",
+    "శ్రోతల్",
+    "శోధించి",
+    "ఖ్యాతిన్",
+    "భాగవతముం",
+    "ప్రీతిన్",
+    "పురాణకథఁ",
+    "శాటీముక్త",
+    "శీర్ణలా",
+    "సురోజభర",
+    "ధైర్యము",
+    "ఠావుల్",
+    "మూర్ఛ",
+    "వచ్ఛెఁ",
+    "నితఃపరం",
+    "యీశ్వర",
+    "యోగీంద్ర",
+    "నమోస్తుతే",
+    "ఘోరా",
+    "ఘోరీ",
+    "తారతుషార",
+    "సుధాసమాన",
+    "మహాయశా",
+    "నీరదభృంగ",
+    "భాను",
+    "కేశవ",
+    "వారిజనాభ",
+    "జగన్నిధీ",
+    "సభభంబు",
+    "ఖచరప్లుత",
+    "త్ఖేటకన్",
+    "శంఖ",
+    "సంధింపడే",
+    "డభ్రగపతిం",
+    "సౌధంబు",
+    "సరః",
+    "పర్యంక",
+    "సంరంభియై",
+    "డంభోధిఁ",
+    "గుంభినిం",
+    "దిశలం",
+    "నిశలన్",
+    "ఖద్యోత",
+    "డీశుండు",
+    "శరణ్యము",
+    "వాఃకణ",
+    "నాత్మభవు",
+    "నీశ్వరు",
+    "శరణంబు",
+    "భానుసమాన",
+    "భారలగంబుల",
+    "విశ్రమ",
+    "స్థానము",
+    "సన్మనః",
+    "షట్పద",
+    "శృం",
+    "ధృత",
+    "కౌస్తుభ",
+    "శబ్దములన్",
+    "శంకాంతంక",
+    "ప్రజ్ఞల్",
+    "భనములు",
+    "రేఫమును",
+    "శకటునిఁ",
+    "శూరతన్",
+    "సుకర్మము",
+    "శాంతి",
+    "మునీంద్ర",
+    "కర్మముల",
+    "నజ్ఞుఁ",
+    "జభములు",
+    "కృపానిధి",
+    "ధరఁ",
+    "రంగధామున్",
+    "ఘనకలుష",
+    "భీమున్",
+    "ద్రిభువన",
+    "కాండోద్ధత",
+    "దోచ్ఛ్రయ",
+    "క్షోభగా",
+    "సామర్థ్యం",
+    "యింద్రారి",
+    "భీకరంబైన",
+    "శ్రీవాణీ",
+    "దృఢమయిన",
+    "వీణాధరీ",
+    "వనజభవ",
+    "ముఖాబ్జాత",
+    "శుభాంగీ",
+    "ఏణీనేత్రా",
+    "పవిత్రా",
+    "క్షోణిన్",
+    "యంఘ్రుల",
+    "దృఢంబై",
+    "రభనయయల్",
+    "గాఢమగు",
+    "నృహరీ",
+    "భూసురుల్",
+    "స్ఫురద",
+    "భూపా",
+    "కృష్ణరాయా",
+    "ప్రాజ్ఞా",
+    "ఆంధ్రభోజా",
+    "సార్వభౌమా",
+    "ధీసార",
+    "జయశ్రీ",
+    "మహేంద్ర",
+    "ప్రతిముం",
+    "సమధిక",
+    "గఠోరా",
+    "దంష్ట్రా",
+    "ర్భరలీలన్",
+    "దిశల",
+    "ద్రువన్",
+    "ద్ధతిఁ",
+    "ద్రుంచి",
+    "జక్షు",
+    "మాశావితతి",
+    "దోర్వీర్య",
+    "ప్రతతిం",
+    "ధ్గతిఁ",
+    "రసత్రయ",
+    "భంగిగ",
+    "భవ్యమగున్",
+    "భవ్యవిభో",
+    "నిజాశిత",
+    "కుక్షి",
+    "దీక్ష",
+    "పాక్షుని",
+    "రఘురాము",
+    "కథన్",
+    "శైలరసర్తు",
+    "చక్రధరున్",
+    "పురాకృత",
+    "సనాతనశైలి",
+    "ఘనంబుగ",
+    "ఋత్వి",
+    "సృష్టి",
+    "గుక్షి"
+  ],
+  "desya_words": [
+    "యతి",
+    "చిలిపి",
+    "హరి",
+    "నగు",
+    "జను",
+    "మఱి",
+    "బగున్",
+    "గలఁ",
+    "చలికి",
+    "మును",
+    "పలుకు",
+    "పడె",
+    "విడిచి",
+    "యంచు",
+    "లేక",
+    "గోరి",
+    "గారిచే",
+    "విరచితం",
+    "జెంది",
+    "సకల",
+    "బట్టి",
+    "నెవ్వని",
+    "తండ్రి",
+    "హరీ",
+    "దగున్",
+    "తగు",
+    "గూడి",
+    "బగు",
+    "మూఁడు",
+    "బంగరు",
+    "పదములు",
+    "గగంబుల్",
+    "సదా",
+    "కదా",
+    "విన్",
+    "సుమంగలి",
+    "నందు",
+    "నననన",
+    "చేత",
+    "రీతి",
+    "వినుత",
+    "హరిఁ",
+    "నొక్క",
+    "గొల్తు",
+    "డని",
+    "వణకెరా",
+    "యిది",
+    "వెన్నెల",
+    "వెలుగు",
+    "కన్నుల",
+    "వెలిగె",
+    "జేసి",
+    "నొప్పు",
+    "పాద",
+    "జనిత",
+    "పరమ",
+    "గుమ్మడేడే",
+    "తులసి",
+    "కరములు",
+    "జిహ్వ",
+    "చూడ్కులు",
+    "వీనులు",
+    "మనము",
+    "మీఁది",
+    "జేర్చి",
+    "యయ్యెన్",
+    "యొప్పున్",
+    "జెప్పన్",
+    "యగున్",
+    "లమరున్",
+    "నజజర",
+    "లీపదమాలి",
+    "నాదగున్",
+    "ననరాల్",
+    "తాల్చు",
+    "లలితన్",
+    "జరల్",
+    "నలి",
+    "నొక",
+    "మహా",
+    "నొప్పున్",
+    "మొప్పన్",
+    "కరులన్",
+    "సజసాగాలన్",
+    "నుతింతురు",
+    "గని",
+    "ననలు",
+    "ఐదు",
+    "గమునై",
+    "బాగగు",
+    "గజంబులఁ",
+    "వదలి",
+    "విలోచన",
+    "లగమున్",
+    "తగి",
+    "మగణ",
+    "గుహక",
+    "సగగ",
+    "మాతల్",
+    "నానాల్",
+    "వము",
+    "వసుగజమత",
+    "యతులమరన్",
+    "మనసు",
+    "తెలుగు",
+    "రామ",
+    "లలిత",
+    "నాలుగు",
+    "మఱియు",
+    "పిరాట్ల",
+    "వెంకట",
+    "బహు",
+    "గాని",
+    "మువ్వురు",
+    "గురువులు",
+    "వాలి",
+    "మది",
+    "డంచు",
+    "బ్ర",
+    "గన్",
+    "వణకె",
+    "నెల్ల",
+    "గాన",
+    "యగు",
+    "తాను",
+    "తల్లి",
+    "సరి",
+    "కలత",
+    "వాని",
+    "పడి",
+    "రూపు",
+    "డంచుఁ",
+    "పూని",
+    "జెప్ప",
+    "జరగుఁ",
+    "గర్వ",
+    "గురు",
+    "విహిత",
+    "మమ్ము",
+    "జూచి",
+    "నీవు",
+    "సరిపల్లి",
+    "కరుణఁ",
+    "వరము",
+    "జనక",
+    "లేదు",
+    "గాంతమై",
+    "నైన",
+    "లొందన్",
+    "చను",
+    "ఇతఁడు",
+    "బెం",
+    "రమా",
+    "అందమై",
+    "చనున్",
+    "మదిన్",
+    "బొంది",
+    "యంచున్",
+    "నమో",
+    "డంచున్",
+    "బాగౌ",
+    "గనఁగన్",
+    "మమ్ముఁ",
+    "నగణము",
+    "మీఁదన్",
+    "విరమణము",
+    "క్రమమున",
+    "చూడవే",
+    "వసుమతిన్",
+    "జకార",
+    "విరతులు",
+    "నిజంబు",
+    "గలయఁగ",
+    "ననల",
+    "విరతి",
+    "బాడిరి",
+    "నీవే",
+    "లోపల",
+    "డెవ్వఁడు",
+    "విరతియు",
+    "మమరున్",
+    "మలయజ",
+    "రంబును",
+    "రహి",
+    "పరిపుల్ల",
+    "తిరిగి",
+    "చేరి",
+    "జగతి",
+    "నిది",
+    "గొలువ",
+    "లందు",
+    "చక్కని",
+    "పలికెడిది",
+    "పలికెద",
+    "పలుకగ",
+    "నేలా",
+    "మాటలు",
+    "పాలనా",
+    "చటుల",
+    "పటు",
+    "రాయంచ",
+    "బలుకుదు",
+    "మొదల",
+    "నిలుపంగ",
+    "మహాక్కర",
+    "మొదట",
+    "ముదము",
+    "మొదలుగ",
+    "ననఁగ",
+    "జెప్పఁ",
+    "వెలయు",
+    "చంచలమ్మై",
+    "బ్రావళ్ళు",
+    "గూర్ప",
+    "నది",
+    "డనుచు",
+    "యతిమాఱు",
+    "నిడక",
+    "నేఁ",
+    "కలఁ",
+    "డందురు",
+    "డందు",
+    "వాఁడు",
+    "వెదకి",
+    "దాని",
+    "బిట్టు",
+    "మారి",
+    "సము",
+    "లిచట",
+    "నోరు",
+    "చలియు",
+    "వరుసతో",
+    "యేను",
+    "పతి",
+    "గావున",
+    "వెండి",
+    "తోడ",
+    "పైన",
+    "నలువురు",
+    "ఇపుడు",
+    "మూడు",
+    "కపట",
+    "మాట",
+    "జరగు",
+    "జూపి",
+    "కోరిన",
+    "చెలియ",
+    "చెలిమి",
+    "వలపు",
+    "బంగారమని",
+    "చెబితివి",
+    "చెలిని",
+    "చూడవు",
+    "కాదు",
+    "కంటిని",
+    "కలువ",
+    "కలలో",
+    "నులికి",
+    "లేచితిని",
+    "నేనిట",
+    "తారలు",
+    "నవ్వుల",
+    "చూపర",
+    "వజ్రపు",
+    "తునకలా",
+    "పిలిచి",
+    "యలసితి",
+    "పిలుపు",
+    "వినదా",
+    "వడి",
+    "మించి",
+    "డనఁగఁ",
+    "నేలు",
+    "గలుగ",
+    "యెంతయు",
+    "యొప్పు",
+    "నవతార",
+    "నని",
+    "నొగి",
+    "యలవడు",
+    "దవుదౌ",
+    "వులగాం",
+    "చెంగై",
+    "నువాసము",
+    "దళహరి",
+    "చ్చేదవి",
+    "లాసము",
+    "పాహిపాహి",
+    "హిమ",
+    "దమన",
+    "నాతి",
+    "పుణ్య",
+    "కుల",
+    "దనుజ",
+    "బాణ",
+    "రుచి",
+    "దివిజ",
+    "ఆటలు",
+    "పాట",
+    "గోపదేవీ",
+    "కన్నతల్లీ",
+    "గుమ్మడిని",
+    "అమ్మ",
+    "గోపెమ్మా",
+    "నర్చించు",
+    "జూచు",
+    "మ్రొక్కు",
+    "దవిలిన",
+    "వలగొను",
+    "పందికై",
+    "పోరాడ",
+    "డెవ్వని",
+    "బలమున",
+    "కిచ్చెఁ",
+    "లావున",
+    "నిమ్మేన",
+    "నుండ",
+    "బెంపుఁ",
+    "గంటిఁ",
+    "గాలకేయ",
+    "నివాత",
+    "జంపితి",
+    "గోగ్రహణము",
+    "నాఁడు",
+    "గడచితి",
+    "మంచిది",
+    "మెత్తు",
+    "వందు",
+    "బిది",
+    "నరు",
+    "నెఱుఁగ",
+    "రంగనారతుల",
+    "పోవుఁ",
+    "నహము",
+    "బీడించి",
+    "బిగియఁ",
+    "నయముతో",
+    "మెల్లన",
+    "కెగయఁ",
+    "యటమీఁద",
+    "నురమందు",
+    "హత్తించి",
+    "క్రమ్మఱఁ",
+    "దాలు",
+    "మూలమునకుఁ",
+    "దఱిమి",
+    "నిలిపి",
+    "మమతతో",
+    "సేర్చి",
+    "నాసాస్య",
+    "మార్గములు",
+    "మూసి",
+    "వికచ",
+    "సరసిరుహ",
+    "నయనయుగ",
+    "నిగమవినుత",
+    "సురనికర",
+    "రుచిరతర",
+    "కనకవసన",
+    "వరగమన",
+    "సతతజపరత",
+    "నియమసరణి",
+    "చరిత",
+    "తిలకమును",
+    "దెగడు",
+    "రచన",
+    "నెసఁగిన",
+    "చెవుల",
+    "రవణములును",
+    "కరకమలయుగళ",
+    "మురళియును",
+    "నిలుకడయు",
+    "నిటలతటి",
+    "నెఱయు",
+    "కురులు",
+    "దినము",
+    "చదువు",
+    "గురుఁడు",
+    "మంద",
+    "నీకు",
+    "నాటి",
+    "వెలది",
+    "కెల్ల",
+    "నాకు",
+    "సత్త్వ",
+    "వినుము",
+    "జతజంబు",
+    "రెంట",
+    "నొందున్",
+    "మూఁటన్",
+    "యిటు",
+    "మనో",
+    "గోమలి",
+    "బిం",
+    "బయ్యె",
+    "మగుచున్",
+    "దగన్",
+    "మాపాలి",
+    "దేవుండు",
+    "డిచ్చు",
+    "పెద్దల్",
+    "నహంబాది",
+    "నొండెన్",
+    "దకారాదిగా",
+    "దకారంబులం",
+    "బెల్లు",
+    "చెందన్",
+    "దండకాకార",
+    "మేపారఁ",
+    "గీర్తింతు",
+    "కారంబె",
+    "కానీ",
+    "మెండుగా",
+    "బాలా",
+    "మురారీ",
+    "సరసాంక",
+    "సజసాయ",
+    "సరసీజ",
+    "జలజాత",
+    "యొప్పగున్",
+    "వ్రేత",
+    "రజంబుపై",
+    "రగంబుల్",
+    "సొంపుగ",
+    "బెంపొందన్",
+    "గ్రుఁడు",
+    "మనికి",
+    "మొప్పున్",
+    "జీర",
+    "అంతన్",
+    "పొందఁ",
+    "జెప్పిన",
+    "జగతిని",
+    "సాగన్",
+    "మదిని",
+    "గూర్తు",
+    "బారన్",
+    "బ్రీతిం",
+    "జరించున్",
+    "నిటు",
+    "గిరి",
+    "వెలయఁగఁ",
+    "నిం",
+    "జేసెన్",
+    "దనర్చు",
+    "సగంబుల్",
+    "దోయి",
+    "మీకు",
+    "నొప్పగున్",
+    "గజయతి",
+    "సతవడి",
+    "నయననగో",
+    "న్నతిని",
+    "నంది",
+    "పొందఁగాఁ",
+    "బదగతి",
+    "చని",
+    "విహరిమ్చ",
+    "వెళ్ళగ",
+    "వేడ్కగా",
+    "ముమ్దర",
+    "తోచె",
+    "కాంతుల",
+    "కల్కియై",
+    "అన్నుల",
+    "మిన్నయె",
+    "అల్లన",
+    "నాడుచున్",
+    "వెన్నెలె",
+    "ఆడిన",
+    "వీణతో",
+    "మాతంగ",
+    "నిన్ను",
+    "నన్న",
+    "సుకవులు",
+    "నుతింపఁగా",
+    "బడఁతి",
+    "గమి",
+    "పఱవన్",
+    "పసమీరు",
+    "రుచికనుచే",
+    "సురుల్",
+    "మహాగ్నికి",
+    "గొసరైన",
+    "చూపులఁ",
+    "గాదె",
+    "దిగ్యతిఁ",
+    "రత్న",
+    "నలినిఁ",
+    "బదునొకటి",
+    "నానజసలున్",
+    "లలితగతి",
+    "కలరు",
+    "నిల",
+    "దనరినన్",
+    "గజరాజమౌను",
+    "గాక",
+    "ననలును",
+    "వనరుహ",
+    "గయుక్తిఁ",
+    "గుమా",
+    "నరజరల్",
+    "జగల్",
+    "గదించినం",
+    "యరయఁ",
+    "గడున్",
+    "గడు",
+    "సేసి",
+    "జగత్పతీ",
+    "కావవే",
+    "బాడి",
+    "ననననాయల్",
+    "కమరు",
+    "గాగన్",
+    "నరల్",
+    "నజల్",
+    "జెన్నుగా",
+    "జెల్లు",
+    "రంగనరపతీ",
+    "సార",
+    "నందముగ",
+    "తరలి",
+    "చెన్నగున్",
+    "కారంబై",
+    "వెలయును",
+    "ముకుంద",
+    "వాఁడె",
+    "బోఁడిమి",
+    "దెచ్చిన",
+    "డీతనిఁ",
+    "బోలలే",
+    "రిల",
+    "నెవ్వరున్",
+    "వీఁ",
+    "వేఁడి",
+    "వెంట",
+    "జాగము",
+    "లొందఁగాన్",
+    "బెద్దల్",
+    "పట్టున్",
+    "జుమీ",
+    "జెప్పెం",
+    "గలంగి",
+    "బడి",
+    "పోరుచున్",
+    "మోహలతా",
+    "దేహముబోదు",
+    "దేహి",
+    "క్రియ",
+    "ముండె",
+    "దంత",
+    "వరద",
+    "పారున్",
+    "గలండు",
+    "గాంచె",
+    "విమల",
+    "వెలయ",
+    "బ్రజా",
+    "లగంబుమీద",
+    "మమరు",
+    "పదుమూఁట",
+    "గవు",
+    "సకారయుతమై",
+    "నయుత",
+    "రేచన",
+    "రీతిన్",
+    "దేవీ",
+    "యుక్తమై",
+    "మేదిని",
+    "గొని",
+    "చారుమతి",
+    "యొప్పును",
+    "సనగసంగతి",
+    "సారెకుఁ",
+    "సద్యతి",
+    "లసద్గతిని",
+    "ననం",
+    "నళిన",
+    "మలసి",
+    "మహి",
+    "వెలయున్",
+    "నలిన",
+    "నటలగమున్",
+    "చెలువము",
+    "తొడలు",
+    "మెడలు",
+    "నొడలు",
+    "పలుకుల",
+    "నీయగ",
+    "మససిత",
+    "సమదరిపు",
+    "గజహరి",
+    "మదగజవసు",
+    "నలగము",
+    "లెనయఁగ",
+    "నరవరనుత",
+    "రమణక",
+    "ఎనిమిది",
+    "నిలుపుచు",
+    "నిరవుగ"
+  ],
+  "archaic_words": [
+    "మఱి",
+    "కృష్ణయ్యా",
+    "బగున్",
+    "గలఁ",
+    "దగున్",
+    "మూఁడు",
+    "విన్",
+    "హరిఁ",
+    "మీఁది",
+    "యయ్యెన్",
+    "ఉపస్థితముచేయున్",
+    "జస్తగాప్తిన్",
+    "యొప్పున్",
+    "జెప్పన్",
+    "యగున్",
+    "లమరున్",
+    "మహితోజ్జ్వలన్",
+    "నాదగున్",
+    "లలితన్",
+    "నవమాలినిన్",
+    "నొప్పున్",
+    "మొప్పన్",
+    "కరులన్",
+    "సజసాగాలన్",
+    "వృత్తము",
+    "రంగనృపతీ",
+    "నశ్వగతిన్",
+    "వంశపత్రపతితన్",
+    "గజంబులఁ",
+    "జంపకకేసరిన్",
+    "లగమున్",
+    "యయల్గంబులోలాఖ్యన్",
+    "లపవాహాఖ్యన్",
+    "మత్తాక్రీడన్",
+    "యతులమరన్",
+    "కృష్ణ",
+    "మఱియు",
+    "శివరామకృష్ణ",
+    "లోకరక్షణకృత్యులోకైకనిత్యు",
+    "డంచుఁ",
+    "జరగుఁ",
+    "మమ్ము",
+    "కరుణఁ",
+    "ధృతి",
+    "రేఫయున్",
+    "లొందన్",
+    "ఇతఁడు",
+    "షడ్యతిన్",
+    "చనున్",
+    "మదిన్",
+    "యంచున్",
+    "డంచున్",
+    "గనఁగన్",
+    "మమ్ముఁ",
+    "మీఁదన్",
+    "వసుమతిన్",
+    "నిజంబు",
+    "గలయఁగ",
+    "నసయుతములగుచున్",
+    "డెవ్వఁడు",
+    "మమరున్",
+    "గృతులన్",
+    "నియుక్తిన్",
+    "లుఠదభంగతరంగమృదంగనిశ్వన",
+    "కలాపకలాపిజాలమున్",
+    "ఘటకచరత్కరేణుకరకంపితసారముశీతసైలమున్",
+    "ననఁగ",
+    "జెప్పఁ",
+    "కృతుల",
+    "ద్విపదకుఁ",
+    "గీర్తించుచోఁ",
+    "యతిమాఱు",
+    "నేఁ",
+    "కలఁ",
+    "వాఁడు",
+    "డనఁగఁ",
+    "గృతి",
+    "సురరక్షకునిఁ",
+    "మధువైరిఁ",
+    "ఫాలాక్షుఁ",
+    "కిచ్చెఁ",
+    "బెంపుఁ",
+    "గంటిఁ",
+    "కవచాదిదైత్యులఁ",
+    "నాఁడు",
+    "కురుకులాంభోనిధిఁ",
+    "సిద్ధంబు",
+    "మాకర్ణనీయంబు",
+    "గృహములలోపల",
+    "గృహమేధులగు",
+    "నెఱుఁగ",
+    "నిద్రాసక్తిఁ",
+    "పోవుఁ",
+    "మూలాధారచక్రంబుఁ",
+    "ప్రాణంబు",
+    "బిగియఁ",
+    "నాభితలముఁ",
+    "హృత్సరోజము",
+    "కెగయఁ",
+    "యటమీఁద",
+    "క్రమ్మఱఁ",
+    "మూలమునకుఁ",
+    "దఱిమి",
+    "భ్రూయుగమధ్యంబు",
+    "దృ",
+    "మృగమద",
+    "నిజహృదయ",
+    "మృగమదము",
+    "నలఁతిపవడముఁ",
+    "నెసఁగిన",
+    "నెఱయు",
+    "హృదయ",
+    "గురుఁడు",
+    "హంసపంచకంబు",
+    "జతజంబు",
+    "నొందున్",
+    "మూఁటన్",
+    "వృత్తం",
+    "వృత్త",
+    "గృష్ణా",
+    "మగుచున్",
+    "దగన్",
+    "నిత్యాసదృక్షుండు",
+    "సౌఖ్యమ్ము",
+    "నొండెన్",
+    "చెందన్",
+    "గకారావసానంబు",
+    "మేపారఁ",
+    "రెల్లప్పుడున్",
+    "వృత్తమమరున్",
+    "సంభవయతిన్",
+    "యొప్పగున్",
+    "విశ్రాంతిన్",
+    "గురుయుక్తిన్",
+    "భామగురుప్రతిభన్",
+    "బెంపొందన్",
+    "గోమలవృత్తమగున్",
+    "గ్రుఁడు",
+    "మొప్పున్",
+    "భజింతున్",
+    "అంతన్",
+    "పొందఁ",
+    "సాగన్",
+    "సరోజనాభున్",
+    "జతజద్విగోక్తిన్",
+    "బారన్",
+    "ధరన్",
+    "జరించున్",
+    "వెలయఁగఁ",
+    "ధరిత్రిన్",
+    "జేసెన్",
+    "సమాఖ్యన్",
+    "నొప్పగున్",
+    "బంభరగానమగున్",
+    "రంగనృపా",
+    "లతావృత్తము",
+    "చెలువమరున్",
+    "భక్తిన్",
+    "పొందఁగాఁ",
+    "భూనుతమయ్యెన్",
+    "నాడుచున్",
+    "విశ్రమమునన్",
+    "నుతింపఁగా",
+    "వసనంబులూడఁగఁ",
+    "బడఁతి",
+    "పఱవన్",
+    "నఱ",
+    "తగులఁబడియున్",
+    "చూపులఁ",
+    "దిగ్యతిఁ",
+    "జరేఫలున్",
+    "నలినిఁ",
+    "నానజసలున్",
+    "లష్టవిశ్రమరీతిఁ",
+    "దనరినన్",
+    "రంగనృపాల",
+    "గయుక్తిఁ",
+    "యరయఁ",
+    "జంద్రభానువృత్తమౌను",
+    "గడున్",
+    "సరసిరుహభవసదృశచతుర",
+    "గాగన్",
+    "శ్రీనాథున్",
+    "దేవరాజమునకుఁ",
+    "రసాంద్రగణములన్",
+    "చెన్నగున్",
+    "సూర్యయతిన్",
+    "యెల్లకృతుల",
+    "కల్పితభాగలన్",
+    "దిశాయతిన్",
+    "వాఁడె",
+    "ద్రిదివద్రుమంబు",
+    "ధరిత్రికిన్",
+    "బోఁడిమి",
+    "శూరుఁ",
+    "డీతనిఁ",
+    "నెవ్వరున్",
+    "వీఁ",
+    "భీమవిశ్రమవృత్తి",
+    "వేఁడి",
+    "లొందఁగాన్",
+    "పట్టున్",
+    "పోరుచున్",
+    "నిహద్దపదమున్",
+    "దీనదశన్",
+    "శల్యమైన్",
+    "పారున్",
+    "నజాభరసంబులున్",
+    "గృతిన్",
+    "కలితవృత్త",
+    "పదుమూఁట",
+    "విశ్రమమొప్పినన్",
+    "భుజగంబగున్",
+    "కదియంగమూఁడుసజముల్",
+    "రీతిన్",
+    "భాదిరనత్రయంబు",
+    "విశ్వనృపతీ",
+    "సాధ్వియగున్",
+    "సారెకుఁ",
+    "వెలయున్",
+    "నటలగమున్",
+    "మలనగిరిత్రయమహితయతుల్దగిమయలజవృత్తము",
+    "మహివెలయున్",
+    "లెనయఁగ",
+    "లాక్షణియనఁదగునతులితమదనవిలాసలలితగుణగణజలధీ",
+    "నెరపన్",
+    "నెలవులన్",
+    "సురలతఁ",
+    "విచిత్రంబునందున్",
+    "రుచించున్",
+    "సురుచిరమయ్యెన్",
+    "జస్థగంబునన్",
+    "డీయెడన్",
+    "కుమారలలితకున్",
+    "సమానికిన్",
+    "మృడవిశ్రామంబవలన్",
+    "మెఱిసినయంత",
+    "శృంగారాఖ్యఁ",
+    "జెలంగున్",
+    "యుక్తిన్",
+    "భానులఁ",
+    "విజయమగున్",
+    "సననగములతోన్",
+    "నిర్వదియొకటన్",
+    "ననభసతననయగప్రాప్తిన్",
+    "రుద్రప్రౌఢినిఁ",
+    "బందొమ్మిదిటన్",
+    "జకారములున్",
+    "బ్రభువృత్తమగున్",
+    "పటుతరమృదంగోద్యత్",
+    "నిచయకృతసాహాయ్యున్",
+    "ప్రాక్సృష్టిన్",
+    "జలజభవకృత",
+    "మహాధాయ్యున్",
+    "చెలువలరినన్",
+    "విభుఁడు",
+    "రంగనృపతి",
+    "వసుమతిఁ",
+    "రవియతిన్",
+    "నభరననారలన్",
+    "దళితవిమతనృపాలకా",
+    "మలఁగి",
+    "తైలంబు",
+    "మృగతృష్ణ",
+    "కొమ్ము",
+    "నమృత",
+    "సమృద్ధి",
+    "దేశంబు",
+    "నృపులు",
+    "భాగమ్ము",
+    "ప్రావృష",
+    "భృకుటీ",
+    "ఖండంబు",
+    "చింతనామృత",
+    "నితరంబు",
+    "ఘంటాపథంబు",
+    "మధుపంబు",
+    "నర్కుఁడైన",
+    "దనర్చుచుండఁ",
+    "యవ్వడిపంచమగణమునఁ",
+    "సాఁగ",
+    "నిద్దఱింద్రులును",
+    "ఱమర",
+    "రత్యంతభక్తిఁ",
+    "మధ్యాక్కరంబు",
+    "నొప్పారఁ",
+    "జగతిన్",
+    "నిజమ్ము",
+    "ననఁగఁ",
+    "త్రితయంబు",
+    "నింపుమీఱ",
+    "సరసమధురార్ధములఁ",
+    "మధురాక్కరంబు",
+    "వరుసఁ",
+    "యుగంబు",
+    "కమలశత్రునితోఁ",
+    "నమరుఁ",
+    "నర్థంబు",
+    "ఇనుఁ",
+    "లిద్దఱును",
+    "వనజవైరియుఁ",
+    "గృత్తకైటభుని",
+    "రనుచుఁ",
+    "నెమకంగఁ",
+    "నిండిమీఱ",
+    "నిద్దఱింద్రులు",
+    "మూఁ",
+    "సంస్కృతమున",
+    "లోపలఁ",
+    "యయుక్తంబు",
+    "జితదైత్యధీరుఁ",
+    "నీక్రియఁ",
+    "పరఁగఁ",
+    "నినుఁ",
+    "యొక్కొక్కచరణంబుఁ",
+    "నలరుఁ",
+    "బద్మోదరుఁ",
+    "బుణ్యవర్తనుఁ",
+    "మఁట",
+    "డఁట",
+    "మగునఁట",
+    "వేఱొండు",
+    "బలుకఁగ",
+    "లోకస్థులుఁ",
+    "దెగినఁ",
+    "కాకృతి",
+    "వెలుఁగు",
+    "సేవింతున్",
+    "యెడఁ",
+    "గలఁడు",
+    "గలఁడో",
+    "లేఁడో",
+    "రవిఁ",
+    "మఱియొకటి",
+    "డాఁగెన్",
+    "మకరాలయమునఁ",
+    "దిరిగెఁడు",
+    "మఱువున",
+    "కరిగెన్",
+    "లేఁ",
+    "కలఁడు",
+    "కొఱలి",
+    "పాఱఁగా",
+    "నింద్రుఁ",
+    "డంకుశమునఁ",
+    "నిల్పుచున్",
+    "కరమునన్",
+    "ఋజత",
+    "మీఱ",
+    "నిమిఱె",
+    "మెఱసి",
+    "క్రమ్మఱన్",
+    "చారుదేష్ణుఁ",
+    "మేర్పడన్",
+    "దారుణప్రతాపసాల్వదండనాథమండలిన్",
+    "రేఁగినట్లు",
+    "యార్చినన్",
+    "తేజులున్",
+    "చుండఁ",
+    "సవితృవర్గమును",
+    "నొక్కగురుఁడు",
+    "భజింపఁగా",
+    "రచ్యుతున్",
+    "లోనఁ",
+    "దలఁతు",
+    "దారుణంబు",
+    "వాకునకుఁ",
+    "తేరనోపఁ",
+    "గడఁగి",
+    "యనినఁ",
+    "ఘనుఁ",
+    "నాలుగుఁగూర్చి",
+    "మూఁడెడలను",
+    "మూఁడవగణవర్ణంబు",
+    "విశ్వనృపతికి",
+    "నింపుసొంపారుఁ",
+    "తగఁ",
+    "దంపెడిచోటఁ",
+    "సొంపుదనరుఁ",
+    "యంత్రమత్స్యంబు",
+    "వాఁడ",
+    "భావజప్రతిముఁ",
+    "డిబ్బాలకుఁ",
+    "మునిశక్తిఁ",
+    "రిప్డుగావింపుఁ",
+    "లలితయశంబుఁ",
+    "గల్యాణంబుఁ",
+    "ధరణీశుఁ",
+    "డుద్యతదండుఁ",
+    "దండవిధానంబుఁ",
+    "చరితులఁగా",
+    "సద్వృత్తుఁ",
+    "నరిమిత్రవర్జితుఁ",
+    "మారెనీజీవితమ్ము",
+    "ద్యుపతులిద్దఱు",
+    "కృపజూపవా",
+    "కొఱకిట",
+    "సరవిఁ",
+    "మెఱియంగ",
+    "నిద్దఱి",
+    "ద్దఱు",
+    "తెఱెఁగులన్",
+    "శశిఁగూడ",
+    "నర్థంబులన్",
+    "నెఱిఁ",
+    "గ్రాలఁగా",
+    "దొఱఁగ",
+    "వఱలుఁ",
+    "వర్ణనంబు",
+    "మఱియును",
+    "తఱి",
+    "జిత్తజునిగురుఁ",
+    "డనఁగ",
+    "జెలువుగఁ",
+    "జతుర్భుజుఁడు",
+    "నతఁడు",
+    "దాఁగైకొన్న",
+    "నందగోపాత్మజుఁడు",
+    "ఇతనిఁ",
+    "గొల్చినఁ",
+    "నెసఁగు",
+    "నివ్విభుఁ",
+    "రెంటఁ",
+    "నంబుజోదరుఁ",
+    "దలంచెదఁ",
+    "ననిమిషాధిపలఘుయతినిడఁగ",
+    "నలరువృషభగమనము",
+    "నిజయువతిఁ",
+    "కాయజునిఁ",
+    "దనతనయుఁ",
+    "నెలమిఁ",
+    "దేవతలఁ",
+    "నుతిపాఠకులఁ",
+    "నిరుమాఱులఘువుల",
+    "గణింపఁగ",
+    "చేఁ",
+    "నృప",
+    "శ్రీవనితాధిపుఁ",
+    "భజింపుఁడు",
+    "భక్తిఁ",
+    "దలంపుఁడు",
+    "నాల్గిటఁ",
+    "యనుఁచు",
+    "కృష్ణుఁ",
+    "దేశభాషణములఁ",
+    "ద్విగుణతురగవల్గనమునఁ",
+    "విజయమంగళంబు",
+    "తీయచెఱకు",
+    "మృదువుగ",
+    "వృష్టియు",
+    "హనచతుష్టయంబు",
+    "ఋతుల",
+    "గృతులఁ",
+    "సదృశ",
+    "సౌహృదానుగుణ్య",
+    "కృతప్రియా",
+    "కూర్చొనినన్",
+    "రానీకన్",
+    "రతదేశగౌరవంబురంజిలెన్",
+    "తృప్తాత్ములయ్యిగొనితీరైనగుమ్మిడులదీవించుభూసురగణం",
+    "గుప్తంబులైజనినగోత్రీకులన్ఋణముగొమ్మంచుతర్పణదినం",
+    "క్షిప్తానకుందుమదిసిద్ధందినాత్మగనికృత్స్నమ్ము",
+    "కృష్ణునిపరం",
+    "హృదయమున",
+    "సహృదయునకు",
+    "కృపనిడి",
+    "చక్రహస్తునిఁ",
+    "కుంభినీధవుఁ",
+    "నిర్గుణబ్రహ్మంబు",
+    "నివృత్తి",
+    "నమందవృష్టిఁ",
+    "గ్రందుకొనుఁ",
+    "మందలింపఁ",
+    "భద్రమగుఁగాక",
+    "నెఱిఁగింపు",
+    "వాంఛితంబు",
+    "దేవదేవుఁడ",
+    "శివునిఁ",
+    "బూజింపఁడేని",
+    "నుడువఁడేని",
+    "సత్యంబు",
+    "లోనుగాఁ",
+    "దలఁపఁడేనిఁ",
+    "నేటికిఁ",
+    "కడుపుఁ",
+    "గోశంబు",
+    "వీక్షింపవలయుఁ",
+    "నాలింపఁజనును",
+    "గోవిదులఁ",
+    "సేయఁదగుఁ",
+    "నెఱుఁగనిచో",
+    "నేరమెంచఁగూడ",
+    "పరిహృతసంగుఁడై",
+    "విశాలరూపమందుఁ",
+    "జిత్తముఁ",
+    "నెఱపి",
+    "బుధుఁడు",
+    "యేఁగెనేని",
+    "రాఁడు",
+    "లైనఁ"
+  ],
+  "sandhi_stems": [
+    "యతి",
+    "నమస్తే",
+    "శ్రీ",
+    "చిలిపి",
+    "హరి",
+    "నగు",
+    "జను",
+    "మఱి",
+    "కృష్ణయ్యా",
+    "బగున్",
+    "గలఁ",
+    "చలికి",
+    "బుద్ధి",
+    "మును",
+    "పలుకు",
+    "పడె",
+    "విడిచి",
+    "యంచు",
+    "లేక",
+    "గోరి",
+    "గారిచే",
+    "విరచితం",
+    "జెంది",
+    "సకల",
+    "బట్టి",
+    "నెవ్వని",
+    "తండ్రి",
+    "నమః",
+    "హరీ",
+    "దగున్",
+    "తగు",
+    "గూడి",
+    "బగు",
+    "మూఁడు",
+    "బంగరు",
+    "పదములు",
+    "గగంబుల్",
+    "సదా",
+    "కదా",
+    "విన్",
+    "సుమంగలి",
+    "నందు",
+    "నననన",
+    "బుధులు",
+    "చేత",
+    "రీతి",
+    "వినుత",
+    "హరిఁ",
+    "నొక్క",
+    "గొల్తు",
+    "ద్విపద",
+    "డని",
+    "వణకెరా",
+    "యిది",
+    "వెన్నెల",
+    "వెలుగు",
+    "కన్నుల",
+    "వెలిగె",
+    "నాకాశమున",
+    "జేసి",
+    "నొప్పు",
+    "విభవ",
+    "పాద",
+    "జనిత",
+    "పరమ",
+    "గుమ్మడేడే",
+    "తులసి",
+    "కరములు",
+    "జిహ్వ",
+    "చూడ్కులు",
+    "శిరము",
+    "వీనులు",
+    "మనము",
+    "మీఁది",
+    "జేర్చి",
+    "యయ్యెన్",
+    "రంగేంద్రా",
+    "యొప్పున్",
+    "జెప్పన్",
+    "యగున్",
+    "న్నభర",
+    "లమరున్",
+    "నజజర",
+    "లీపదమాలి",
+    "నాదగున్",
+    "స్వరయతి",
+    "ననరాల్",
+    "ప్రభాఖ్యం",
+    "తాల్చు",
+    "న్నభాశి",
+    "లలితన్",
+    "తభల్",
+    "జరల్",
+    "నలి",
+    "నజభయల్",
+    "నొక",
+    "మహా",
+    "నొప్పున్",
+    "మొప్పన్",
+    "కరులన్",
+    "సజసాగాలన్",
+    "నుతింతురు",
+    "గని",
+    "ననలు",
+    "వృత్తము",
+    "రంగనృపతీ",
+    "ఐదు",
+    "భకారములుం",
+    "గమునై",
+    "నశ్వగతిన్",
+    "బాగగు",
+    "భరనభనలగల్",
+    "సజసాస్వలౌ",
+    "గజంబులఁ",
+    "వదలి",
+    "విలోచన",
+    "లగమున్",
+    "తగి",
+    "సింహరేఖ",
+    "ధిమిత",
+    "ధిమిక",
+    "మగణ",
+    "గుహక",
+    "సగగ",
+    "మాతల్",
+    "నానాల్",
+    "వము",
+    "వసుగజమత",
+    "యతులమరన్",
+    "మనసు",
+    "తెలుగు",
+    "ఘటిత",
+    "రామ",
+    "లలిత",
+    "నాలుగు",
+    "కృష్ణ",
+    "మఱియు",
+    "పిరాట్ల",
+    "వెంకట",
+    "ప్రసాద్",
+    "బహు",
+    "గాని",
+    "మువ్వురు",
+    "గురువులు",
+    "వాలి",
+    "మది",
+    "పూర్ణ",
+    "నడురాత్రి",
+    "డంచు",
+    "బ్ర",
+    "గన్",
+    "వణకె",
+    "నెల్ల",
+    "గాన",
+    "యగు",
+    "తాను",
+    "త్రిపద",
+    "తల్లి",
+    "ప్రేమ",
+    "సరి",
+    "కలత",
+    "వాని",
+    "పడి",
+    "రూపు",
+    "సుధల",
+    "డంచుఁ",
+    "పూని",
+    "జెప్ప",
+    "జరగుఁ",
+    "గర్వ",
+    "గురు",
+    "విహిత",
+    "మమ్ము",
+    "జూచి",
+    "నీవు",
+    "సరిపల్లి",
+    "కరుణఁ",
+    "వరము",
+    "ధృతి",
+    "జనక",
+    "లేదు",
+    "రేఫయున్",
+    "గాంతమై",
+    "రేఫల్",
+    "నైన",
+    "లొందన్",
+    "చను",
+    "ఇతఁడు",
+    "క్షితి",
+    "బెం",
+    "షడ్యతిన్",
+    "రమా",
+    "అందమై",
+    "చనున్",
+    "మదిన్",
+    "బొంది",
+    "యంచున్",
+    "నమో",
+    "డంచున్",
+    "బాగౌ",
+    "శైల",
+    "గనఁగన్",
+    "మమ్ముఁ",
+    "నగణము",
+    "మీఁదన్",
+    "విరమణము",
+    "క్రమమున",
+    "చూడవే",
+    "వసుమతిన్",
+    "జకార",
+    "విరతులు",
+    "నిజంబు",
+    "గలయఁగ",
+    "ననల",
+    "విరతి",
+    "బాడిరి",
+    "నీవే",
+    "లోపల",
+    "డెవ్వఁడు",
+    "విరతియు",
+    "మమరున్",
+    "గృతులన్",
+    "మలయజ",
+    "రంబును",
+    "రహి",
+    "పరిపుల్ల",
+    "తిరిగి",
+    "చేరి",
+    "జగతి",
+    "నిది",
+    "గొలువ",
+    "లందు",
+    "భరత",
+    "చక్కని",
+    "పలికెడిది",
+    "భవహర",
+    "పలికెద",
+    "గాథ",
+    "పలుకగ",
+    "నేలా",
+    "మాటలు",
+    "పాలనా",
+    "చటుల",
+    "పటు",
+    "రాయంచ",
+    "స్ఫురిత",
+    "బలుకుదు",
+    "మొదల",
+    "నిలుపంగ",
+    "మహాక్కర",
+    "మొదట",
+    "సూర్యుండు",
+    "ముదము",
+    "ప్రాస",
+    "మొదలుగ",
+    "నింద్రులు",
+    "ననఁగ",
+    "జెప్పఁ",
+    "కృతుల",
+    "వెలయు",
+    "చంచలమ్మై",
+    "బ్రావళ్ళు",
+    "ద్విపదకుఁ",
+    "గూర్ప",
+    "నది",
+    "డనుచు",
+    "యతిమాఱు",
+    "నిడక",
+    "నేఁ",
+    "కలఁ",
+    "డందురు",
+    "డందు",
+    "వాఁడు",
+    "వెదకి",
+    "దాని",
+    "భజన",
+    "బిట్టు",
+    "మారి",
+    "సము",
+    "లిచట",
+    "నోరు",
+    "చలియు",
+    "వరుసతో",
+    "నిర్మించి",
+    "యేను",
+    "పతి",
+    "గావున",
+    "ధర్మ",
+    "వెండి",
+    "తోడ",
+    "పైన",
+    "నలువురు",
+    "ఇపుడు",
+    "మూడు",
+    "కపట",
+    "మాట",
+    "జరగు",
+    "జూపి",
+    "కోరిన",
+    "చెలియ",
+    "చెలిమి",
+    "వలపు",
+    "బంగారమని",
+    "చెబితివి",
+    "చెలిని",
+    "చూడవు",
+    "కాదు",
+    "కంటిని",
+    "కలువ",
+    "కలలో",
+    "నులికి",
+    "లేచితిని",
+    "నేనిట",
+    "తారలు",
+    "చంద్రుడు",
+    "నవ్వుల",
+    "చూపర",
+    "వజ్రపు",
+    "తునకలా",
+    "పిలిచి",
+    "యలసితి",
+    "పిలుపు",
+    "వినదా",
+    "వడి",
+    "ఫలము",
+    "మించి",
+    "డనఁగఁ",
+    "నేలు",
+    "గలుగ",
+    "యెంతయు",
+    "యొప్పు",
+    "నవతార",
+    "నని",
+    "నొగి",
+    "యలవడు",
+    "దవుదౌ",
+    "వులగాం",
+    "చెంగై",
+    "నువాసము",
+    "దళహరి",
+    "చ్చేదవి",
+    "లాసము",
+    "గృతి",
+    "పాహిపాహి",
+    "హిమ",
+    "దమన",
+    "ఘోర",
+    "నాతి",
+    "సమస్త",
+    "పుణ్య",
+    "వివిధ",
+    "కుల",
+    "దనుజ",
+    "బాణ",
+    "రుచి",
+    "దివిజ",
+    "సాధు",
+    "మనోజ్ఞ",
+    "భక్త",
+    "ఆటలు",
+    "పాట",
+    "గోపదేవీ",
+    "కన్నతల్లీ",
+    "గుమ్మడిని",
+    "అమ్మ",
+    "గోపెమ్మా",
+    "కమలాక్షు",
+    "నర్చించు",
+    "శ్రీనాథు",
+    "వర్ణించు",
+    "జూచు",
+    "శేషశాయికి",
+    "మ్రొక్కు",
+    "విష్ణు",
+    "మధువైరిఁ",
+    "దవిలిన",
+    "భగవంతు",
+    "వలగొను",
+    "పందికై",
+    "పోరాడ",
+    "ఫాలాక్షుఁ",
+    "డెవ్వని",
+    "బలమున",
+    "కిచ్చెఁ",
+    "బాశుపతము",
+    "లావున",
+    "నిమ్మేన",
+    "దేవేంద్రు",
+    "నుండ",
+    "బెంపుఁ",
+    "గంటిఁ",
+    "గాలకేయ",
+    "నివాత",
+    "జంపితి",
+    "గోగ్రహణము",
+    "నాఁడు",
+    "గడచితి",
+    "క్షితిపతి",
+    "ప్రశ్న",
+    "సిద్ధంబు",
+    "మంచిది",
+    "మెత్తు",
+    "రఖిలశుభద",
+    "వందు",
+    "ముఖ్యం",
+    "బిది",
+    "యఖిల",
+    "నరు",
+    "లేశమైన",
+    "నెఱుఁగ",
+    "రంగనారతుల",
+    "రాత్రి",
+    "పోవుఁ",
+    "నహము",
+    "బీడించి",
+    "ప్రాణంబు",
+    "బిగియఁ",
+    "నాభితలముఁ",
+    "నయముతో",
+    "మెల్లన",
+    "కెగయఁ",
+    "యటమీఁద",
+    "నురమందు",
+    "హత్తించి",
+    "క్రమ్మఱఁ",
+    "దాలు",
+    "మూలమునకుఁ",
+    "దఱిమి",
+    "నిలిపి",
+    "మమతతో",
+    "సేర్చి",
+    "క్కర్ణ",
+    "నాసాస్య",
+    "మార్గములు",
+    "మూసి",
+    "వికచ",
+    "సరసిరుహ",
+    "నయనయుగ",
+    "నిగమవినుత",
+    "జలధిసుత",
+    "కుచకలశ",
+    "మృగమద",
+    "నిజహృదయ",
+    "ధరణిభరణ",
+    "సురనికర",
+    "కటిఘటిత",
+    "రుచిరతర",
+    "కనకవసన",
+    "భుజగరిపు",
+    "వరగమన",
+    "సతతజపరత",
+    "నియమసరణి",
+    "చరిత",
+    "మృగమదము",
+    "తిలకమును",
+    "దెగడు",
+    "నధరపుటము",
+    "రచన",
+    "నెసఁగిన",
+    "చెవుల",
+    "రవణములును",
+    "కరకమలయుగళ",
+    "మురళియును",
+    "నిలుకడయు",
+    "నిటలతటి",
+    "నెఱయు",
+    "కురులు",
+    "హృదయ",
+    "దినము",
+    "చదువు",
+    "గురుఁడు",
+    "మంద",
+    "నీకు",
+    "నాటి",
+    "వెలది",
+    "కెల్ల",
+    "నాకు",
+    "సత్త్వ",
+    "వినుము",
+    "జతజంబు",
+    "రెంట",
+    "నొందున్",
+    "మూఁటన్",
+    "యిటు",
+    "వృత్తం",
+    "రమేశ",
+    "మనో",
+    "గోమలి",
+    "వృత్త",
+    "బిం",
+    "గృష్ణా",
+    "బయ్యె",
+    "మగుచున్",
+    "దగన్",
+    "దక్షుండు",
+    "మాపాలి",
+    "దేవుండు",
+    "ధీరుం",
+    "డిచ్చు",
+    "సౌఖ్యమ్ము",
+    "పెద్దల్",
+    "నహంబాది",
+    "నొండెన్",
+    "దకారాదిగా",
+    "దకారంబులం",
+    "బెల్లు",
+    "చెందన్",
+    "దండకాకార",
+    "మేపారఁ",
+    "గీర్తింతు",
+    "కారంబె",
+    "కానీ",
+    "మెండుగా",
+    "బాలా",
+    "మురారీ",
+    "సరసాంక",
+    "సజసాయ",
+    "సరసీజ",
+    "సంభవయతిన్",
+    "జలజాత",
+    "నేత్రా",
+    "యొప్పగున్",
+    "వ్రేత",
+    "రజంబుపై",
+    "రగంబుల్",
+    "సొంపుగ",
+    "బెంపొందన్",
+    "గ్రుఁడు",
+    "మనికి",
+    "మొప్పున్",
+    "జీర",
+    "భజింతున్",
+    "భావింపంగా",
+    "అంతన్",
+    "పొందఁ",
+    "జెప్పిన",
+    "జగతిని",
+    "సాగన్",
+    "మదిని",
+    "గూర్తు",
+    "బారన్",
+    "బ్రీతిం",
+    "ధరన్",
+    "జరించున్",
+    "నిటు",
+    "గిరి",
+    "వెలయఁగఁ",
+    "నిం",
+    "ధరిత్రిన్",
+    "జేసెన్",
+    "భువి",
+    "దనర్చు",
+    "సగంబుల్",
+    "సమాఖ్యన్",
+    "దోయి",
+    "మీకు",
+    "నొప్పగున్",
+    "ప్రజిత",
+    "గజయతి",
+    "ననభాగల",
+    "రంగనృపా",
+    "సతవడి",
+    "రంగేశ్వర",
+    "నయననగో",
+    "న్నతిని",
+    "భక్తిన్",
+    "రననభతతి",
+    "నంది",
+    "పొందఁగాఁ",
+    "బదగతి",
+    "చని",
+    "భారసవంబుల",
+    "విహరిమ్చ",
+    "వెళ్ళగ",
+    "వేడ్కగా",
+    "ముమ్దర",
+    "తోచె",
+    "కాంతుల",
+    "కల్కియై",
+    "అన్నుల",
+    "మిన్నయె",
+    "అల్లన",
+    "నాడుచున్",
+    "వెన్నెలె",
+    "ఆడిన",
+    "పేర్మిని",
+    "వీణతో",
+    "దైతేయభంజన",
+    "మాతంగ",
+    "మదనాఖ్య",
+    "నిన్ను",
+    "నన్న",
+    "సుకవులు",
+    "నుతింపఁగా",
+    "బడఁతి",
+    "గమి",
+    "పఱవన్",
+    "పసమీరు",
+    "రుచికనుచే",
+    "సురుల్",
+    "మహాగ్నికి",
+    "గొసరైన",
+    "చూపులఁ",
+    "గాదె",
+    "దిగ్యతిఁ",
+    "భూమి",
+    "రత్న",
+    "జరేఫలున్",
+    "నలినిఁ",
+    "బదునొకటి",
+    "నానజసలున్",
+    "లలితగతి",
+    "కలరు",
+    "నిల",
+    "సజభాస",
+    "దనరినన్",
+    "గజరాజమౌను",
+    "రంగనృపాల",
+    "గాక",
+    "ననలును",
+    "వనరుహ",
+    "గయుక్తిఁ",
+    "గుమా",
+    "రాభ",
+    "నరజరల్",
+    "జగల్",
+    "గదించినం",
+    "యరయఁ",
+    "రంగభూవరా",
+    "గడున్",
+    "గడు",
+    "సేసి",
+    "జగత్పతీ",
+    "కావవే",
+    "బాడి",
+    "ననననాయల్",
+    "కమరు",
+    "దశమయతియు",
+    "గాగన్",
+    "నరల్",
+    "నజల్",
+    "భసలును",
+    "జెన్నుగా",
+    "నభవయతి",
+    "స్థితియు",
+    "జెల్లు",
+    "రంగనరపతీ",
+    "చారుభసన",
+    "భూరిజన",
+    "దిశా",
+    "సార",
+    "నందముగ",
+    "తరలి",
+    "చెన్నగున్",
+    "శుభికా",
+    "కారంబై",
+    "వెలయును",
+    "దిశాయతిన్",
+    "ముకుంద",
+    "నాథ",
+    "వాఁడె",
+    "వధూమణి",
+    "బోఁడిమి",
+    "దెచ్చిన",
+    "శూరుఁ",
+    "డీతనిఁ",
+    "బోలలే",
+    "రిల",
+    "నెవ్వరున్",
+    "వీఁ",
+    "డధికుం",
+    "భూతిలకం",
+    "వేఁడి",
+    "భారసంబుల",
+    "వెంట",
+    "జాగము",
+    "లొందఁగాన్",
+    "బెద్దల్",
+    "పట్టున్",
+    "జుమీ",
+    "జెప్పెం",
+    "గలంగి",
+    "బడి",
+    "పోరుచున్",
+    "మోహలతా",
+    "దేహముబోదు",
+    "దేహి",
+    "క్రియ",
+    "దీనదశన్",
+    "ముండె",
+    "భీషణ",
+    "దంత",
+    "పరిఘట్టిత",
+    "ఖురాగ్ర",
+    "శల్యమైన్",
+    "వరద",
+    "స్త్రీరూ",
+    "పారున్",
+    "గలండు",
+    "గాంచె",
+    "విమల",
+    "వెలయ",
+    "బ్రజా",
+    "లగంబుమీద",
+    "ధరం",
+    "గృతిన్",
+    "ప్రణుత",
+    "కలితవృత్త",
+    "మమరు",
+    "నభల్",
+    "నభరసవముల్",
+    "పదుమూఁట",
+    "ఘనవజారత",
+    "గవు",
+    "సిద్ధి",
+    "సకారయుతమై",
+    "నయుత",
+    "విశ్రమా",
+    "శ్రయమగు",
+    "రేచన",
+    "విశారదా",
+    "రీతిన్",
+    "దేవీ",
+    "యుక్తమై",
+    "మేదిని",
+    "భద్రిణికి",
+    "మేరునగధీర",
+    "గొని",
+    "సనాథ",
+    "క్ష్మాధర",
+    "చారుమతి",
+    "యొప్పును",
+    "భజల్",
+    "సనభజల్",
+    "సనగసంగతి",
+    "సారెకుఁ",
+    "ద్రయోదశ",
+    "సప్తదశ",
+    "సద్యతి",
+    "లసద్గతిని",
+    "ననం",
+    "మధు",
+    "నళిన",
+    "మలసి",
+    "మహి",
+    "వెలయున్",
+    "నలిన",
+    "నటలగమున్",
+    "చెలువము",
+    "తొడలు",
+    "మెడలు",
+    "నొడలు",
+    "పలుకుల",
+    "నీయగ",
+    "మససిత",
+    "సమదరిపు",
+    "గజహరి",
+    "మదగజవసు",
+    "నలగము",
+    "లెనయఁగ",
+    "నరవరనుత",
+    "రమణక",
+    "ఎనిమిది",
+    "నిలుపుచు",
+    "నిరవుగ",
+    "భసలము",
+    "లింపుగ",
+    "నెరపన్",
+    "కొని",
+    "దరమగు",
+    "పొలువుగ",
+    "వసువులు",
+    "మురిపెపు",
+    "యతులుగ",
+    "నెలవులన్",
+    "తెక",
+    "లయి",
+    "సుకాం",
+    "సుందరి",
+    "వందింతును",
+    "నందంబున",
+    "స్వ",
+    "సురలతఁ",
+    "సొరిది",
+    "నయంబుల్",
+    "రుచించున్",
+    "యయంబుల్",
+    "భాసుర",
+    "భసగల్",
+    "స్వస్థ",
+    "సద్విభూతి",
+    "రస్థ",
+    "డీయెడన్",
+    "రఘూత్తమం",
+    "చేర",
+    "ఈరజాగ్రగా",
+    "సమానికిన్",
+    "రజవ",
+    "న్యాస",
+    "మొప్పగుం",
+    "రంబుగా",
+    "సమాని",
+    "క్షీణ",
+    "భతంబుల్",
+    "లగముల్",
+    "వారక",
+    "న్గడు",
+    "జెలంగున్",
+    "సతయభనననయ",
+    "యుక్తిన్",
+    "లోతులు",
+    "భానులఁ",
+    "జొప్పడి",
+    "నేర్పడ",
+    "విజయమగున్",
+    "సైనికయుత",
+    "రంగాధిప",
+    "సల్లాణసు",
+    "భసభతనల్",
+    "వసుమనువుల",
+    "జెల్వై",
+    "విరమణములు",
+    "వరలం",
+    "నసమ",
+    "సురుచి",
+    "శ్రీహరిసమ",
+    "రుజులగు",
+    "యతులొనరుట",
+    "వనరుహమై",
+    "రంగాధిపతీ",
+    "పరగు",
+    "లిపుల",
+    "వెడలకు",
+    "రమణం",
+    "నననలు",
+    "నైదు",
+    "నటన",
+    "చతురశఫరి",
+    "శకుని",
+    "వెలుచు",
+    "జలజభవకృత",
+    "నుతిభరిత",
+    "మహితచరుని",
+    "హితనుత",
+    "రుచిరమహి",
+    "నభనభల్",
+    "నగణముల్",
+    "వగణయుతమయి",
+    "విభుఁడు",
+    "రంగనృపతి",
+    "వసుమతిఁ",
+    "గుసుమమౌ",
+    "రవియతిన్",
+    "ప్రబలు",
+    "తవిలి",
+    "పొదివి",
+    "పుణికి",
+    "మలఁగి"
+  ],
+  "prosody_terminology": [
+    "అంగజాస్త్రము",
+    "అంతరాక్కర",
+    "అంత్యప్రాస",
+    "అంబుజ (మణ్డలమ్)",
+    "అంబురుహము",
+    "అక్కర",
+    "అక్షరగణము",
+    "అజిత ప్రతాపము",
+    "అతివినయ",
+    "అద్రితనయా",
+    "అనుకూలా",
+    "అనుప్రాస",
+    "అపరాజితము (పరాజితము)",
+    "అపవాహ",
+    "అప్రమేయా",
+    "అబ్జవిచిత్రా , పుష్పవిచిత్రా",
+    "అభీకమ్",
+    "అర్ణ",
+    "అర్ణవ(అర్హవ)",
+    "అర్ధకుసుమితా",
+    "అర్హవ",
+    "అలసగతి",
+    "అల్పాక్కర",
+    "అశ్వగతి (ఖగతిః , అశ్వాక్రాంత , పద్మముఖీ , సంగత)",
+    "అశ్వధాటి,సితస్తవకః",
+    "అశ్వలలితము (అద్రితనయా)",
+    "అష్టమూర్తి",
+    "అసంబాధ",
+    "ఆటవెలది",
+    "ఆలోల",
+    "ఇందువదన",
+    "ఇందువదన , ఇన్ద్రవదనా",
+    "ఇంద్రగణము",
+    "ఇంద్రవంశము(ఇన్దువంశా)",
+    "ఇంద్రవజ్రము",
+    "ఇన్దువంశా",
+    "ఇల",
+    "ఇల2",
+    "ఉజ్జ్వల",
+    "ఉత్కళిక",
+    "ఉత్పలమాల",
+    "ఉత్సవ , ఉత్సాహ , చామర , తూణక , మహోత్సవ , శాలిని-2 , ప్రశాంతి",
+    "ఉత్సాహము",
+    "ఉత్సుక (మదనోద్ధురా)",
+    "ఉద్దామ",
+    "ఉద్ధర్షిణీ , ఔద్ధర్షిణి , కర్ణోత్పలా , మధుమాధవీ , శోభావతీ , సింహోన్నతా , సింహోద్ధతా , మదనము",
+    "ఉపజాతి",
+    "ఉపస్థిత-1",
+    "ఉపస్థిత-2 (స్త్రీ , శిఖండి , విరుత)",
+    "ఉపేంద్రవజ్రము",
+    "ఋషభగజవిలసితమ్",
+    "ఏకరూప",
+    "కందం",
+    "కందము",
+    "కణికా",
+    "కణ్ఠీ",
+    "కనకప్రభ (మంజుభాషిణి , జయా , నందినీ , ప్రబోధితా , మనోవతీ , విలంబితా , సునందినీ , సుమంగలీ)",
+    "కనకలత",
+    "కనకలతిక , అచలవిరతిః",
+    "కన్య",
+    "కమలవిలసితము(సురుచిర , ఉపచిత్ర , సుపవిత్ర)",
+    "కమలాకర",
+    "కరశయా",
+    "కరిబృంహితము",
+    "కర్మిష్ఠా",
+    "కలరవము",
+    "కలహంసః",
+    "కలహంసి",
+    "కలావతీ , అతిరుచిరా , సదాగతి",
+    "కలిత",
+    "కలితాంత , కాంత , కాంతి , మోటనకమ్",
+    "కల్యాణ",
+    "కవికంఠభూషణ (కవికంఠవిభూషణ)",
+    "కవికంఠవిభూషణ",
+    "కవిరాజవిరాజితము (హంసగతి , మహాతరుణీదయిత , శ్రవణాభరణమ్)",
+    "కాంత",
+    "కాంతోత్పీడా",
+    "కిరీట",
+    "కిశోర (కరశయా)",
+    "కిసలయ , తిలకా",
+    "కుటగతి",
+    "కుటజగతి(కుటగతి)",
+    "కుప్యమ్",
+    "కుమారలలిత-1 (స్విదా)",
+    "కుమారలలిత-2",
+    "కుమారి (కురరీరుతా)",
+    "కురరీరుతా",
+    "కుసుమ",
+    "కుసుమ షట్పద",
+    "కుసుమవిచిత్ర (గజలలిత)",
+    "కుసుమితలతావేల్లిత",
+    "కోకిలకాక , నర్దటకమ్",
+    "కోమల",
+    "కోమలి",
+    "కౌముది (చరపదమ్)",
+    "క్రౌంచపదం (పంచశిర , కోకపదమ్)",
+    "క్షప , చంద్రిక-2",
+    "క్షమ(క్షప , చంద్రిక-2)",
+    "క్ష్మాహార",
+    "ఖగతిః , అశ్వాక్రాంత , పద్మముఖీ , సంగత",
+    "ఖచరప్లుతము",
+    "గజరాజ",
+    "గజలలిత",
+    "గజవిలసిత (ఋషభగజవిలసితమ్)",
+    "గణనాథ",
+    "గణము",
+    "గాయక",
+    "గీతాలంబనము (కలితాంత , కాంత , కాంతి , మోటనకమ్)",
+    "గురువు",
+    "గోవృష",
+    "గౌరి",
+    "చంచరీకాతతి",
+    "చంచరీకావళి-1 (చంచరీకాతతి)",
+    "చంచరీకావళి-2",
+    "చంచల (చిత్రశోభ,చిత్రమ్)",
+    "చండవృష్టిప్రయాత",
+    "చంద్రకళ",
+    "చంద్రగణము",
+    "చంద్రభాను",
+    "చంద్రరేఖ",
+    "చంద్రలేఖ",
+    "చంద్రవదన",
+    "చంద్రవర్త్మ",
+    "చంద్రశేఖర",
+    "చంద్రశ్రీ",
+    "చంద్రశ్రీ (ప్రవరలలితమ్)",
+    "చంద్రిక (భద్రిక-2)",
+    "చంపకకేసరి",
+    "చంపకమాల (సరసీ)",
+    "చంపకమాలి (రుక్మవతి , చంపకమాలి , చంపకమాలా , పుష్పసమృద్ధి , సుభావా)",
+    "చరపదమ్",
+    "చర్చరీ , మల్లికామాల , మాలికోత్తరమాలికా , విబుధప్రియా , హరనర్తన , ఉజ్జ్వల",
+    "చామరమ్",
+    "చారుమతి",
+    "చిత్రపదము",
+    "చిత్రశోభ,చిత్రమ్",
+    "ఛందస్సు",
+    "ఛిత్తక , భ్రమరావళి , నందినీ",
+    "జగణము",
+    "జన , పుష్ప , మద , మధు , బలి",
+    "జయా , నగానితా , నగణికా , లాసినీ , విలాసినీ , కలా",
+    "జలంధరము",
+    "జలదము (లవలీలతా)",
+    "జలదరవ , అలకా",
+    "జలధరమాలా (కాంతోత్పీడా)",
+    "జలోద్ధతగతి",
+    "జాగ్రత్",
+    "జాతి",
+    "జీమూత",
+    "జ్ఞాన",
+    "డమరుక",
+    "డిండిమ",
+    "తగణ దండకము",
+    "తగణము",
+    "తనుమధ్య",
+    "తనుమధ్యమా",
+    "తన్వి",
+    "తరలి",
+    "తరళము (ధ్రువకోకిల)",
+    "తరువోజ",
+    "తాండవజవ",
+    "తారక",
+    "తాళ రగడ",
+    "తురగ",
+    "తురగవల్గన రగడ",
+    "తురగవల్గిత (తురగ)",
+    "తుల్య1",
+    "తుల్య2",
+    "తేటగీతి",
+    "తోటకము (ఛిత్తక , భ్రమరావళి , నందినీ)",
+    "తోదకము-2 , దోధకము , తామరస , కలరవము",
+    "తోధక , తోదక , తోటక , దోధక , తరంగక , బందు , భిత్తక",
+    "తోవకము (తోదకము-2 , దోధకము , తామరస , కలరవము)",
+    "త్రిపది",
+    "త్రిపది2",
+    "త్రిభంగి",
+    "త్వరితగతి",
+    "త్వరితపదగతి",
+    "దండకము",
+    "దయి/పటు",
+    "దర",
+    "దుర్మిల (ద్విమిలా)",
+    "దృతిః",
+    "దేవ",
+    "దేవరాజ",
+    "దోదకము (తోధక , తోదక , తోటక , దోధక , తరంగక , బందు , భిత్తక)",
+    "ద్రుతగతి , చపలా , మధుమతి , లటహ , హరివిలసిత",
+    "ద్రుతపాదగతి",
+    "ద్రుతవిలంబితము (సుందరీ , హరిణప్లుతా)",
+    "ద్విపద",
+    "ద్విపదమాలిక",
+    "ద్విమిలా",
+    "ద్విరదగతి రగడ",
+    "ధరణిధరగతి (జలదరవ , అలకా)",
+    "ధృతి (పృథ్వి , విలంబితగతి)",
+    "ధ్రువకోకిల",
+    "నంద (కణికా)",
+    "నంది",
+    "నందిని (నంది)",
+    "నగణ దండకము",
+    "నగణము",
+    "నత దండకము",
+    "నతి",
+    "నది",
+    "నదీప్రఘోషము",
+    "ననత దండకము",
+    "ననయ దండకము",
+    "ననహత దండకము",
+    "నరేంద్ర",
+    "నర్కుటము (కోకిలకాక , నర్దటకమ్)",
+    "నలిని (భ్రమరావలికా , నలినీ , భ్రమరావళి)",
+    "నవనందిని",
+    "నవమాలిని",
+    "నసహత దండకము",
+    "నాందీముఖి",
+    "నాందీముఖీ",
+    "నాగర (నాగరక)",
+    "నాగరక",
+    "నారాచ (నారాచక)",
+    "నారాచ , నారాచక , మహామలికా , సింహవిక్రీడిత , వరదా",
+    "నారాచ , మహోత్సవ",
+    "నారాచక",
+    "నారాయణ",
+    "నారీ (జన , పుష్ప , మద , మధు , బలి)",
+    "నారీప్లుత",
+    "నిశా-2 (నారాచ , నారాచక , మహామలికా , సింహవిక్రీడిత , వరదా )",
+    "పంక్తి-1 (సుందరి-1 , అక్షరోపపదా , అక్షరపంక్తి , కాంచనమాలా , కుంతలతన్వీ , భూతలతన్వీ , హంసా , పఙ్క్తిః)",
+    "పంక్తి-2(విశ్వముఖీ)",
+    "పంచచామరము (నారాచ , మహోత్సవ)",
+    "పంచశిర , కోకపదమ్",
+    "పణవము (ప్రణవ , హీరాఙ్గీ)",
+    "పదకోకిలకాంక",
+    "పదమాలి (మాలతీ)",
+    "పద్మ",
+    "పద్మకము-1 (పద్మ)",
+    "పద్మకము-2 (పద్మ)",
+    "పద్మనాభము",
+    "పరమేశ",
+    "పరాంతికము",
+    "పరాజితము",
+    "పరివర్ధినీ షట్పద",
+    "పాదము",
+    "పాలాశదళము (త్వరితగతి)",
+    "పుటః",
+    "పురుష(కర్మిష్ఠా)",
+    "పృథివి (పృథ్వి)",
+    "పృథ్వి",
+    "పృథ్వి , విలంబితగతి",
+    "పృథ్వి-2",
+    "ప్రకృతి(సుభగ,అతిమోహా)",
+    "ప్రగుణ",
+    "ప్రణవ , హీరాఙ్గీ",
+    "ప్రభ (ప్రముదితవదన , ప్రభాత , మందాకినీ , గౌరీ , చంచలాక్షీ)",
+    "ప్రభద్రక , భద్రక-2",
+    "ప్రభాకలిత",
+    "ప్రభాకలితము",
+    "ప్రభాతము-2 (మృగేంద్రముఖ , సువక్త్రా , అచల)",
+    "ప్రభు",
+    "ప్రమాణి (ప్రమాణికా)",
+    "ప్రమాణికా",
+    "ప్రమితాక్షరము",
+    "ప్రముదితవదన , ప్రభాత , మందాకినీ , గౌరీ , చంచలాక్షీ",
+    "ప్రవరలలితమ్",
+    "ప్రసవశర (దృతిః)",
+    "ప్రహరణకలికా",
+    "ప్రహరణకలిత (ప్రహరణకలికా)",
+    "ప్రహర్షిణి (మయూరపిచ్ఛ)",
+    "ప్రహేయ (పుటః)",
+    "ప్రాకారబన్ధః",
+    "ప్రాస",
+    "ప్రాసయతి",
+    "ప్రియంవద (మత్తకోకిల)",
+    "ప్రియకాంత(కాంత)",
+    "ప్రీతి (సూరిణీ)",
+    "ఫలసదనము (శిశుభరణమ్)",
+    "బంధుర",
+    "బంధురము",
+    "బలభిన్మణి (అర్ధకుసుమితా)",
+    "బింబము (వలా)",
+    "భంభరగానము",
+    "భగణము",
+    "భద్రకము-1",
+    "భద్రకము-3",
+    "భద్రిక-1 (సుభద్రికా , చంద్రిక , అపరవక్త్ర , ప్రసభ)",
+    "భద్రిక-2",
+    "భద్రిణీ",
+    "భామినీ షట్పద",
+    "భాస్కరవిలసితము",
+    "భుజంగప్రయాతము (అప్రమేయా)",
+    "భుజంగవిజృంభితము",
+    "భుజంగశిశురుతము",
+    "భుజగ",
+    "భుజగశిశుభృతా",
+    "భుజగశిశురుతము (భుజగశిశుభృతా)",
+    "భూతిలకము",
+    "భూనుతము-1 (లతా , వనలతా , వలనా)",
+    "భూనుతము-2",
+    "భూరిధామా",
+    "భోగ షట్పద",
+    "భోగివిలసిత(కుప్యమ్)",
+    "భ్రమరవిలసిత",
+    "భ్రమరావలికా , నలినీ , భ్రమరావళి",
+    "మంగళమణి",
+    "మంగళమహాశ్రీ",
+    "మంజరీ ద్విపద",
+    "మంజరీద్విపద",
+    "మంజుభాషిణి",
+    "మంజుభాషిణి , జయా , నందినీ , ప్రబోధితా , మనోవతీ , విలంబితా , సునందినీ , సుమంగలీ",
+    "మందాక్రాంతము (శ్రీధరా)",
+    "మందారదామ (ప్రాకారబన్ధః)",
+    "మగణము",
+    "మణికమలవిలసితము",
+    "మణిగణనికరము (శశికళ)",
+    "మణిదీప్తి",
+    "మణిభూషణము (మణిభూషణశ్రీ , నూతనమ్ , రమణీయక , సుందర , ఉత్సర)",
+    "మణిభూషణశ్రీ , నూతనమ్ , రమణీయక , సుందర , ఉత్సర",
+    "మణిమాల-1 (అబ్జవిచిత్రా , పుష్పవిచిత్రా)",
+    "మణిమాల-2",
+    "మణిరంగము",
+    "మణ్డలమ్",
+    "మత్త (హంసశ్రేణి)",
+    "మత్తకీర",
+    "మత్తకోకిల",
+    "మత్తకోకిల (చర్చరీ , మల్లికామాల , మాలికోత్తరమాలికా , విబుధప్రియా , హరనర్తన , ఉజ్జ్వల)",
+    "మత్తమయూరము (మాయా)",
+    "మత్తహంసిని (మత్తహాసిని)",
+    "మత్తహాసిని",
+    "మత్తాక్రీడ",
+    "మత్తేభ (అశ్వధాటి,సితస్తవకః)",
+    "మత్తేభవిక్రీడితము",
+    "మదనజవనికా",
+    "మదనదర్ప",
+    "మదనదర్పణ (మదనదర్ప)",
+    "మదనము",
+    "మదనవిలసిత (ద్రుతగతి , చపలా , మధుమతి , లటహ , హరివిలసిత)",
+    "మదనార్త (శారదచన్ద్రః)",
+    "మదనోద్ధురా",
+    "మదరేఖ",
+    "మదిరా , లతాకుసుమ , సంగతా",
+    "మద్రక",
+    "మధుమతి (స్వనకరీ)",
+    "మధురగతి రగడ",
+    "మధురాక్కర",
+    "మధ్యాక్కర",
+    "మనోజ్ఞము",
+    "మనోరమ",
+    "మనోహరము",
+    "మయూరపిచ్ఛ",
+    "మయూరభాషిణి",
+    "మయూరసారి(మయూరభాషిణి)",
+    "మలయజము",
+    "మహాక్కర",
+    "మహామంగళమణి",
+    "మహాస్రగ్ధర",
+    "మాణవక",
+    "మాత్ర",
+    "మానిని (మదిరా , లతాకుసుమ , సంగతా)",
+    "మాయా",
+    "మాలతీ",
+    "మాలిని (నాందీముఖీ)",
+    "ముత్యాల సరము",
+    "ముత్యాల సరము2",
+    "ముత్యాలసరము",
+    "మృగీ",
+    "మృగేంద్రముఖ , సువక్త్రా , అచల",
+    "మేఘవిలసితము",
+    "మేఘవిస్ఫూర్జితం",
+    "మేదిని (వాణి , వాణినీ)",
+    "మేదురదన్తమ్ (కిరీట)",
+    "మోహ ప్రలాపము",
+    "మౌక్తికమాల (అనుకూలా)",
+    "యగణము",
+    "యతి",
+    "యతిమైత్రి",
+    "యశస్వి",
+    "రగడ",
+    "రగణ దండకము",
+    "రగణము",
+    "రతి",
+    "రతిప్రియ",
+    "రథగమన మనోహరము",
+    "రథపదమ్",
+    "రథోద్ధతము (పరాంతికము)",
+    "రమణః",
+    "రమణకము",
+    "రసాలి",
+    "రాజహంస",
+    "రుక్మవతి , చంపకమాలి , చంపకమాలా , పుష్పసమృద్ధి , సుభావా",
+    "రుగ్మవతి",
+    "రుచిరము (కలావతీ , అతిరుచిరా , సదాగతి)",
+    "లక్ష్మీ",
+    "లక్ష్మీధర , పద్మినీ",
+    "లఘువు",
+    "లత (మదనజవనికా)",
+    "లతా , వనలతా , వలనా",
+    "లయగ్రాహి",
+    "లయవిభాతి",
+    "లయహారి",
+    "లలిత",
+    "లలిత-2 (దయి/పటు)",
+    "లలితగతి",
+    "లవలీలతా",
+    "లాక్షణి",
+    "లాటీవిటము",
+    "లీలాకర",
+    "లోల (అభీకమ్)",
+    "వంశపత్రపతిత",
+    "వంశస్థము",
+    "వడి",
+    "వనమంజరి",
+    "వనమయూరము(ఇందువదన , ఇన్ద్రవదనా)",
+    "వనరుహ",
+    "వరాహ",
+    "వలమురి(సులూః)",
+    "వలా",
+    "వసంతతిలకము (ఉద్ధర్షిణీ , ఔద్ధర్షిణి , కర్ణోత్పలా , మధుమాధవీ , శోభావతీ , సింహోన్నతా , సింహోద్ధతా , మదనము)",
+    "వసంతమంజరి",
+    "వసుధ (కిసలయ , తిలకా)",
+    "వసుమతి",
+    "వాణి",
+    "వాణి , వాణినీ",
+    "వాతోర్మి",
+    "వామదేవ",
+    "వారాంగి",
+    "వారిశాలా",
+    "వార్ధక షట్పద",
+    "వాసంతి",
+    "విచికిలిత (కనకలతిక , అచలవిరతిః)",
+    "విచిత్రము (సోమరాజీ)",
+    "విజయ",
+    "విజయభద్ర రగడ",
+    "విజయమంగళ రగడ",
+    "వితాన",
+    "విద్యున్మాలా (విద్యుల్లేఖా)",
+    "విద్యుల్లేఖా",
+    "విద్రుమలత",
+    "వినయము (రమణః)",
+    "విభూతి (చామరమ్)",
+    "విమాన (వారిశాలా)",
+    "వియోగిని",
+    "విరాట్",
+    "విశ్రాంతి",
+    "విశ్వదేవి (వైశ్వదేవీ)",
+    "విశ్వముఖీ",
+    "వీణారచనము",
+    "వృంత (రథపదమ్)",
+    "వృత్త",
+    "వృత్తము",
+    "వృషభగతి రగడ",
+    "వైశ్వదేవీ",
+    "వ్యాళ",
+    "వ్రీడ (వ్రీళ , క్రీడా)",
+    "వ్రీళ , క్రీడా",
+    "శంకర1",
+    "శంకర2",
+    "శంఖ",
+    "శంభు",
+    "శంభునటనము",
+    "శతపత్ర (చారుమతి)",
+    "శర షట్పద",
+    "శరభక్రీడా",
+    "శశికళ",
+    "శశివదన , కనకలతా , చతురంశా , మకరశీర్షా , ముకులితా",
+    "శారదచన్ద్రః",
+    "శార్దూలవిక్రీడితము",
+    "శాలిని",
+    "శాలూర",
+    "శిఖరిణి",
+    "శివశంకర (సురభి)",
+    "శిశుభరణమ్",
+    "శుద్ధవిరాటి (విరాట్)",
+    "శుభిక",
+    "శృంగార",
+    "శోభనమహాశ్రీ",
+    "శ్యేని (సేని)",
+    "శ్రీ (శ్రీః)",
+    "శ్రీః",
+    "శ్రీకర",
+    "శ్రీధరా",
+    "శ్రీమతి",
+    "శ్రీరమణము",
+    "శ్లోకము",
+    "షట్పదము",
+    "సగణము",
+    "సత దండకము",
+    "సతి (కణ్ఠీ)",
+    "సనహత దండకము",
+    "సన్నుత",
+    "సమాని (సమానిక , శ్రద్ధరా)",
+    "సమానిక , శ్రద్ధరా",
+    "సరసాంక",
+    "సరసిజ , మదలేఖా , విధువక్త్రా , రుచిరమ్",
+    "సరసిజము",
+    "సరసీ",
+    "సర్వలఘుసీసము-పూర్వభాగము",
+    "సర్వలఘుసీసము2-పూర్వభాగము",
+    "సాధ్వీ",
+    "సావిత్రి (విద్యుల్లేఖా)",
+    "సింహరేఖ",
+    "సీసం-పూర్వభాగము",
+    "సీసం2-పూర్వభాగము",
+    "సీసము",
+    "సుందరి-1 , అక్షరోపపదా , అక్షరపంక్తి , కాంచనమాలా , కుంతలతన్వీ , భూతలతన్వీ , హంసా , పఙ్క్తిః",
+    "సుందరి-2",
+    "సుందరీ , హరిణప్లుతా",
+    "సుకాంతి (జయా , నగానితా , నగణికా , లాసినీ , విలాసినీ , కలా)",
+    "సుకేసరము (ప్రభద్రక , భద్రక-2)",
+    "సుగంధి (ఉత్సవ , ఉత్సాహ , చామర , తూణక , మహోత్సవ , శాలిని-2 , ప్రశాంతి)",
+    "సుభగ,అతిమోహా",
+    "సుభద్రికా , చంద్రిక , అపరవక్త్ర , ప్రసభ",
+    "సుమంగలి-1 (కలహంసః)",
+    "సుమంగలి-2",
+    "సుముఖి (ద్రుతపాదగతి)",
+    "సురభి",
+    "సురభూజరాజ",
+    "సురలత (శశివదన , కనకలతా , చతురంశా , మకరశీర్షా , ముకులితా)",
+    "సురుచి",
+    "సురుచిర , ఉపచిత్ర , సుపవిత్ర",
+    "సురుచిర-1 (సరసిజ , మదలేఖా , విధువక్త్రా , రుచిరమ్)",
+    "సులూః",
+    "సూరిణీ",
+    "సూర్యగణము",
+    "సేని",
+    "సోమరాజీ",
+    "స్త్రీ",
+    "స్త్రీ , శిఖండి , విరుత",
+    "స్రగ్ధర",
+    "స్రగ్విణీ (లక్ష్మీధర , పద్మినీ)",
+    "స్వనకరీ",
+    "స్వాగతం",
+    "స్విదా",
+    "హంసగతి , మహాతరుణీదయిత , శ్రవణాభరణమ్",
+    "హంసగతి రగడ",
+    "హంసమాల (భూరిధామా)",
+    "హంసరుత",
+    "హంసశ్రేణి",
+    "హంసి",
+    "హగణ దండకము",
+    "హయప్రచార రగడ",
+    "హరనర్తన",
+    "హరిగతి రగడ",
+    "హరిణగతి రగడ",
+    "హరిణప్లుత",
+    "హరిణి",
+    "హలముఖి"
+  ]
+}

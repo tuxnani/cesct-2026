@@ -1,0 +1,45 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller build outputs & large binaries
+build/
+dist/
+*.exe
+*.manifest
+
+# Local environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Generated exports / temporary scratch outputs
+*.xlsx
+*.csv
+*.zip
+*.log
+tmp/
+temp/
+
+# Third-party reference clones (if placed locally)
+chandamu.github.io/
+
+# Editor / OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
